@@ -5,7 +5,7 @@ Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
 Requires Plugins: woocommerce
-Stable tag: 0.9.0-beta.1
+Stable tag: 0.9.0-beta.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Read-only WooCommerce order analytics with native attribution, currency-separate
 
 HUK Order Analytics helps store administrators understand existing WooCommerce orders and their recorded marketing attribution. Reports are generated on request inside WooCommerce > Order Analytics.
 
-This is a beta candidate (0.9.0-beta.1), not an announced stable release. The preferred directory slug has not been reserved or approved by WordPress.org.
+This is an unpublished beta candidate (0.9.0-beta.2), not an announced stable release. The preferred directory slug has not been reserved or approved by WordPress.org.
 
 The plugin reads WooCommerce data through its order APIs. It does not collect attribution, add tracking scripts or change orders. Reports depend on the data WooCommerce has already saved; missing attribution cannot be recovered retrospectively.
 
@@ -36,11 +36,13 @@ There is no advertising-cost import, multi-touch collector, external analytics a
 
 == Installation ==
 
-1. Use a 64-bit PHP 8.3 or later environment with WordPress 7.0 or later and WooCommerce 11.0 or later installed and active.
+1. Use a 64-bit PHP 8.3 or later environment with WordPress 7.0 or later and WooCommerce 9.0 or later installed and active.
 2. For this development candidate, obtain the owner-approved plugin files and place the huk-order-analytics directory inside wp-content/plugins. A public release ZIP is not yet available.
 3. Activate HUK Order Analytics for WooCommerce through the WordPress Plugins screen.
 4. Open WooCommerce > Order Analytics using an account with the manage_woocommerce capability.
 5. Select the report period and filters, then select Generate report.
+
+Activation validates compatibility before accepting a new activation. If an already-active installation becomes incompatible after a dependency downgrade, reporting is blocked and an administrative notice explains the requirement.
 
 The configured lock directory (wp-content by default) must support writable local files and reliable advisory flock locking. If safe locking is unavailable, report generation is refused. Multi-node hosting and arbitrary network filesystems are not qualified.
 
@@ -56,7 +58,7 @@ It uses WooCommerce CRUD and declares HPOS compatibility. HPOS and legacy CPT re
 
 = What versions have been tested? =
 
-Representative local testing includes WordPress 7.0, 7.1.5 and 7.2, WooCommerce 11.0 and 11.3.1, and PHP 8.3, 8.4 and 8.5 in the recorded test lanes. WordPress 7.2 was checked with PHP 8.5 and MySQL 8.4. This is not an exhaustive cross-product of versions. PHP 8.6, Multisite, real shared hosting and multi-node deployments are not qualified. MySQL 8.4 and MariaDB 11.4 have local test evidence; no database-version activation gate is imposed.
+Representative local testing includes WordPress 7.0, 7.1.5 and 7.2, WooCommerce 9.0.0, 10.8.1, 11.0 and 11.3.1, and PHP 8.3, 8.4 and 8.5 in the recorded test lanes. WordPress 7.2 was checked with PHP 8.5 and MySQL 8.4. The Beta 2 compatibility checks covered WooCommerce 9.0.0 and 10.8.1 on WordPress 7.0/PHP 8.3 with HPOS/CPT and EN/UK; a short reference check used WooCommerce 11.3.1 on WordPress 7.2/PHP 8.5. This is not an exhaustive cross-product of versions. PHP 8.6, Multisite, real shared hosting and multi-node deployments are not qualified. MySQL 8.4 and MariaDB 11.4 have local test evidence; no database-version activation gate is imposed.
 
 = What do financial totals represent? =
 
@@ -97,6 +99,11 @@ Store operators remain responsible for access permissions, lawful processing, up
 7. Mobile order cards with expandable UTM details.
 
 == Changelog ==
+
+= 0.9.0-beta.2 =
+* Support WooCommerce 9.0 or later with unchanged WordPress/PHP requirements.
+* Validate compatibility during activation and bootstrap; retain fail-closed reporting after downgrade.
+* Synchronize localized compatibility messages without changing analytics, UI or CSV contracts.
 
 = 0.9.0-beta.1 =
 * Beta version preparation following owner acceptance of Phase 8.

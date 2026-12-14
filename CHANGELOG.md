@@ -1,8 +1,16 @@
 # Changelog
 
-## 0.9.0-beta.1 — Unreleased Beta
+## 0.9.0-beta.2 — Beta source update, 2026-12-14
+
+- Support WooCommerce 9.0+; retain WordPress 7.0+ and 64-bit PHP 8.3+ requirements.
+- Use shared activation/bootstrap compatibility validation, refuse unsupported activations and block reporting after dependency downgrade.
+- Update English/Ukrainian compatibility messages without changing financial calculations, attribution, UI, CSV contracts or resource protection.
+- Targeted checks covered WooCommerce 9.0.0/10.8.1, HPOS/CPT, EN/UK and coexistence with Feriya Order Analytics 1.2.2, plus a short WooCommerce 11.3.1 control.
+- GitHub Release publication is a separate owner action.
+
+## 0.9.0-beta.1 — Published Beta source
 
 - Prepare the first standalone product source snapshot and public documentation.
 - Include read-only WooCommerce reporting, native six-field UTM attribution, currency-separated totals after refunds, Order trends and four localized CSV exports.
 - Include the responsive English/Ukrainian administration interface, authorization checks and bounded on-demand reporting.
-- Stable release 1.0.0 is planned; no release, tag or WordPress.org publication is announced here.
+- Source pre-release v0.9.0-beta.1 was subsequently published. Stable 1.0.0 remains planned; WordPress.org publication is not announced.

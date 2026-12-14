@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: HUK Order Analytics 0.9.0-beta.1\n"
+"Project-Id-Version: HUK Order Analytics 0.9.0-beta.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/huk-order-analytics\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -39,7 +39,7 @@ msgid "HUK Order Analytics requires 64-bit PHP 8.3 or later and WordPress 7.0 or
 msgstr ""
 
 #: huk-order-analytics.php:41
-msgid "HUK Order Analytics requires WooCommerce 11.0 or later."
+msgid "HUK Order Analytics requires WooCommerce 9.0 or later."
 msgstr ""
 
 #: src/AdminPage.php:16
@@ -1317,4 +1317,8 @@ msgstr ""
 #: assets/admin.js
 msgctxt "CSV header"
 msgid "Channel"
+msgstr ""
+
+#: huk-order-analytics.php
+msgid "Plugin activation blocked"
 msgstr ""

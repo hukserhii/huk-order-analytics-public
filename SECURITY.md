@@ -1,10 +1,10 @@
 # Security policy
 
-Version 0.9.0-beta.1 is prerelease software. No supported public stable release is announced by this repository preparation.
+Version 0.9.0-beta.2 is prerelease software. No supported public stable release is announced.
 
 ## Reporting status
 
-Private Vulnerability Reporting is planned for configuration after the public product repository is created/opened. It has not been configured or verified in this work. No active reporting endpoint, security email address or response SLA is advertised. Reporting instructions will be added after the route is configured and verified.
+An active Private Vulnerability Reporting channel has not been verified for this update. No active reporting endpoint, security email address or response SLA is advertised. Reporting instructions will be added after the route is configured and verified.
 
 Do not disclose exploit details in public issues or attach credentials, real customer data, order exports, raw attribution URLs or production logs. A safe initial report should identify the affected version and code path and describe a minimal synthetic reproduction, without sensitive data.
 
