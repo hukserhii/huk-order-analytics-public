@@ -1,0 +1,1329 @@
+# Copyright (C) 2026 HUK
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: HUK Order Analytics 0.9.0-beta.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/huk-order-analytics\n"
+"Last-Translator: HUK\n"
+"Language-Team: Ukrainian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08T09:21:31+00:00\n"
+"PO-Revision-Date: 2026-12-08 00:00+0200\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: huk-order-analytics\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#. Plugin Name of the plugin
+#: huk-order-analytics.php
+msgid "HUK Order Analytics"
+msgstr "HUK Order Analytics"
+
+#. Description of the plugin
+#: huk-order-analytics.php
+msgid "Order analytics and marketing attribution for WooCommerce."
+msgstr "Аналітика замовлень і маркетингова атрибуція для WooCommerce."
+
+#. Author of the plugin
+#: huk-order-analytics.php
+msgid "HUK"
+msgstr "HUK"
+
+#. Author URI of the plugin
+#: huk-order-analytics.php
+msgid "https://www.huk.com.ua/"
+msgstr "https://www.huk.com.ua/"
+
+#: huk-order-analytics.php:22
+msgid "HUK Order Analytics requires 64-bit PHP 8.3 or later and WordPress 7.0 or later."
+msgstr "Для HUK Order Analytics потрібні 64-бітний PHP 8.3 або новіший і WordPress 7.0 або новіший."
+
+#: huk-order-analytics.php:41
+msgid "HUK Order Analytics requires WooCommerce 11.0 or later."
+msgstr "Для HUK Order Analytics потрібен WooCommerce 11.0 або новіший."
+
+#: src/AdminPage.php:16
+#: src/AdminPage.php:108
+msgid "Order Analytics"
+msgstr "Аналітика замовлень"
+
+#: src/AdminPage.php:41
+#: src/AttributionClassifier.php:73
+msgid "Social networks"
+msgstr "Соціальні мережі"
+
+#: src/AdminPage.php:42
+msgid "Search engines"
+msgstr "Пошукові системи"
+
+#: src/AdminPage.php:43
+msgid "AI platforms"
+msgstr "AI-платформи"
+
+#: src/AdminPage.php:44
+msgid "Messaging platforms"
+msgstr "Месенджери"
+
+#: src/AdminPage.php:45
+msgid "Video platforms"
+msgstr "Відеоплатформи"
+
+#: src/AdminPage.php:47
+msgid "Other sources"
+msgstr "Інші джерела"
+
+#: src/AdminPage.php:61
+#: src/AdminPage.php:167
+#: src/AdminPage.php:238
+#: src/AdminPage.php:254
+#: assets/admin.js:647
+msgid "UTM content"
+msgstr "UTM-вміст"
+
+#: src/AdminPage.php:61
+msgid "Campaign"
+msgstr "Кампанія"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:143
+#: src/AdminPage.php:235
+#: src/AdminPage.php:254
+msgid "Source"
+msgstr "Джерело"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:146
+#: src/AdminPage.php:254
+msgid "Channel"
+msgstr "Канал"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:221
+#: src/AdminPage.php:235
+msgid "Count"
+msgstr "Кількість"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:221
+#: src/AdminPage.php:235
+msgid "Share"
+msgstr "Частка"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:254
+#: assets/admin.js:667
+msgid "Total after refunds"
+msgstr "Сума після повернень"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:235
+#: assets/admin.js:667
+msgid "Average order value"
+msgstr "Середній чек"
+
+#: src/AdminPage.php:62
+#: src/AdminPage.php:235
+msgid "Details"
+msgstr "Деталізація"
+
+#: src/AdminPage.php:68
+#: src/AdminPage.php:229
+#: src/AdminPage.php:242
+msgid "Sort by"
+msgstr "Сортування"
+
+#: src/AdminPage.php:69
+#: src/AdminPage.php:229
+msgid "Count ↓"
+msgstr "Кількість ↓"
+
+#: src/AdminPage.php:70
+#: src/AdminPage.php:242
+msgid "Currency ↑, amount ↓"
+msgstr "Валюта ↑, сума ↓"
+
+#: src/AdminPage.php:71
+#: src/AdminPage.php:229
+msgid "Name ↑"
+msgstr "Назва ↑"
+
+#: src/AdminPage.php:73
+#: src/AdminPage.php:230
+msgid "Summary CSV"
+msgstr "Зведений CSV"
+
+#: src/AdminPage.php:86
+#: src/AdminPage.php:256
+msgid "Previous"
+msgstr "Попередня"
+
+#: src/AdminPage.php:87
+#: src/AdminPage.php:256
+msgid "Next"
+msgstr "Наступна"
+
+#: src/AdminPage.php:105
+#: src/ReportController.php:18
+msgid "You do not have permission to access this report."
+msgstr "Недостатньо прав доступу."
+
+#. translators: %s: store time zone.
+#: src/AdminPage.php:109
+#, php-format
+msgid "Orders by traffic source. Time zone: %s. All store languages."
+msgstr "Замовлення за джерелами переходів. Часовий пояс: %s. Усі мови магазину."
+
+#: src/AdminPage.php:111
+msgid "Report filters"
+msgstr "Фільтри звіту"
+
+#: src/AdminPage.php:113
+msgid "Date range"
+msgstr "Період"
+
+#: src/AdminPage.php:114
+msgid "Today"
+msgstr "Сьогодні"
+
+#: src/AdminPage.php:114
+msgid "Yesterday"
+msgstr "Вчора"
+
+#: src/AdminPage.php:114
+msgid "Last 7 days"
+msgstr "Останні 7 днів"
+
+#: src/AdminPage.php:114
+msgid "Last 30 days"
+msgstr "Останні 30 днів"
+
+#: src/AdminPage.php:114
+msgid "Last 90 days"
+msgstr "Останні 90 днів"
+
+#: src/AdminPage.php:114
+msgid "This month"
+msgstr "Поточний місяць"
+
+#: src/AdminPage.php:114
+msgid "Last month"
+msgstr "Попередній місяць"
+
+#: src/AdminPage.php:114
+msgid "This year"
+msgstr "Поточний рік"
+
+#: src/AdminPage.php:114
+msgid "Custom date range"
+msgstr "Довільний період"
+
+#: src/AdminPage.php:118
+msgid "From"
+msgstr "Від"
+
+#: src/AdminPage.php:119
+msgid "To"
+msgstr "До"
+
+#: src/AdminPage.php:121
+msgid "Order statuses"
+msgstr "Статуси замовлень"
+
+#: src/AdminPage.php:128
+#: assets/admin.js:184
+msgid "All statuses"
+msgstr "Усі статуси"
+
+#: src/AdminPage.php:131
+msgid "Select all"
+msgstr "Вибрати всі"
+
+#: src/AdminPage.php:132
+msgid "Clear all"
+msgstr "Зняти всі"
+
+#: src/AdminPage.php:141
+msgid "You can select multiple statuses."
+msgstr "Можна вибрати кілька статусів."
+
+#: src/AdminPage.php:143
+msgid "All sources"
+msgstr "Усі джерела"
+
+#: src/AdminPage.php:146
+msgid "All channels"
+msgstr "Усі канали"
+
+#: src/AdminPage.php:151
+msgid "Device type"
+msgstr "Тип пристрою"
+
+#: src/AdminPage.php:151
+msgid "All devices"
+msgstr "Усі пристрої"
+
+#: src/AdminPage.php:156
+msgid "Report view"
+msgstr "Вигляд звіту"
+
+#: src/AdminPage.php:157
+msgid "Main report"
+msgstr "Основний звіт"
+
+#: src/AdminPage.php:158
+msgid "Main report + UTM campaigns"
+msgstr "Основний + UTM-кампанії"
+
+#: src/AdminPage.php:159
+msgid "Main report + UTM content"
+msgstr "Основний + UTM-вміст"
+
+#: src/AdminPage.php:160
+msgid "Full report with UTM"
+msgstr "Повний звіт з UTM"
+
+#: src/AdminPage.php:165
+msgid "Additional UTM filters"
+msgstr "Додаткові UTM-фільтри"
+
+#: src/AdminPage.php:167
+#: src/AdminPage.php:254
+#: assets/admin.js:647
+msgid "UTM campaign"
+msgstr "UTM-кампанія"
+
+#: src/AdminPage.php:167
+msgid "All campaigns"
+msgstr "Усі кампанії"
+
+#: src/AdminPage.php:167
+msgid "Find a campaign"
+msgstr "Знайти кампанію"
+
+#: src/AdminPage.php:167
+msgid "All content"
+msgstr "Увесь вміст"
+
+#: src/AdminPage.php:167
+msgid "Find content"
+msgstr "Знайти вміст"
+
+#: src/AdminPage.php:177
+msgid "Select labels and generate the report again to narrow the results. To view campaign content, select “Main report + UTM content” or “Full report with UTM”."
+msgstr "Щоб уточнити звіт, виберіть мітки й сформуйте його повторно. Для перегляду матеріалів кампанії виберіть вигляд «Основний + UTM-вміст» або «Повний звіт з UTM»."
+
+#: src/AdminPage.php:179
+msgid "Clear UTM filters"
+msgstr "Скинути UTM-фільтри"
+
+#: src/AdminPage.php:180
+msgid "Available UTM labels appear after you generate a report. All campaigns and content are included by default."
+msgstr "Доступні UTM-мітки з’являться після формування звіту. Усі кампанії та матеріали буде враховано автоматично."
+
+#: src/AdminPage.php:184
+msgid "The initial query can match up to 10,000 orders. For large reports, shorten the date range or select fewer statuses."
+msgstr "До 10 000 замовлень у початковій вибірці. Для великих звітів звузьте період або статуси."
+
+#: src/AdminPage.php:186
+msgid "Diagnostics for this request"
+msgstr "Діагностика цього запиту"
+
+#: src/AdminPage.php:188
+msgid "Generate report"
+msgstr "Сформувати звіт"
+
+#: src/AdminPage.php:194
+msgid "Report diagnostics"
+msgstr "Діагностика формування звіту"
+
+#: src/AdminPage.php:195
+msgid "Times are in milliseconds. Peak memory covers the entire PHP request."
+msgstr "Значення часу в мілісекундах. Пік пам’яті стосується всього PHP-запиту."
+
+#: src/AdminPage.php:199
+msgid "Report by source"
+msgstr "Звіт за джерелами"
+
+#: src/AdminPage.php:200
+msgid "The previous report is displayed. Select “Generate report” to apply the changes and restore export."
+msgstr "Показано попередній звіт. Щоб застосувати зміни та відновити експорт, натисніть «Сформувати звіт»."
+
+#: src/AdminPage.php:204
+#: src/AdminPage.php:254
+#: assets/admin.js:654
+msgid "Orders"
+msgstr "Замовлення"
+
+#: src/AdminPage.php:205
+msgid "What does attribution coverage mean?"
+msgstr "Що означають дані про перехід?"
+
+#: src/AdminPage.php:205
+msgid "This is the share of orders with at least one stored attribution signal. The source may still be unknown."
+msgstr "Це частка замовлень, для яких збережено хоча б одну ознаку переходу. Вона не гарантує, що джерело вдалося визначити."
+
+#: src/AdminPage.php:208
+msgid "Order totals"
+msgstr "Суми замовлень"
+
+#: src/AdminPage.php:209
+msgid "Includes shipping and taxes, minus recorded refunds. Each currency is shown separately."
+msgstr "Із доставкою та податками, за вирахуванням зареєстрованих повернень. Кожна валюта — окремо."
+
+#: src/AdminPage.php:210
+msgid "Order totals do not represent payments received or profit. An order status does not confirm payment."
+msgstr "Сума замовлень не є фактично отриманими коштами або прибутком. Статус замовлення не гарантує оплати."
+
+#: src/AdminPage.php:216
+msgid "Breakdown by source"
+msgstr "Розподіл за джерелами"
+
+#: src/AdminPage.php:219
+msgid "Orders by device"
+msgstr "Замовлення за пристроями"
+
+#: src/AdminPage.php:221
+#: src/AdminPage.php:254
+msgid "Device"
+msgstr "Пристрій"
+
+#: src/AdminPage.php:227
+msgid "Order sources"
+msgstr "Джерела замовлень"
+
+#: src/AdminPage.php:234
+msgid "Source statistics, horizontally scrollable"
+msgstr "Статистика джерел, горизонтальна прокрутка"
+
+#: src/AdminPage.php:235
+msgid "Order statistics by source, with currencies shown separately"
+msgstr "Статистика замовлень за джерелами; кожна валюта окремо"
+
+#: src/AdminPage.php:235
+msgid "Order total after refunds"
+msgstr "Сума замовлень після повернень"
+
+#: src/AdminPage.php:237
+msgid "UTM campaigns"
+msgstr "UTM-кампанії"
+
+#: src/AdminPage.php:240
+msgid "Order details"
+msgstr "Деталізація замовлень"
+
+#: src/AdminPage.php:242
+msgid "Date ↓"
+msgstr "Дата ↓"
+
+#: src/AdminPage.php:242
+msgid "Order ID ↑"
+msgstr "Номер ↑"
+
+#: src/AdminPage.php:243
+msgid "Detailed CSV"
+msgstr "Детальний CSV"
+
+#: src/AdminPage.php:247
+msgid "Source in order details"
+msgstr "Джерело деталізації"
+
+#: src/AdminPage.php:247
+msgid "All report sources"
+msgstr "Усі джерела звіту"
+
+#: src/AdminPage.php:251
+msgid "Clear UTM drill-down"
+msgstr "Скинути UTM-деталізацію"
+
+#: src/AdminPage.php:253
+msgid "Orders, horizontally scrollable"
+msgstr "Замовлення, горизонтальна прокрутка"
+
+#: src/AdminPage.php:254
+msgid "Orders in the selected report"
+msgstr "Замовлення вибраного звіту"
+
+#: src/AdminPage.php:254
+msgid "Date"
+msgstr "Дата"
+
+#: src/AdminPage.php:254
+msgid "Status"
+msgstr "Статус"
+
+#: src/AdminPage.php:254
+msgid "UTM source"
+msgstr "UTM Source"
+
+#: src/AdminPage.php:254
+msgid "UTM medium"
+msgstr "UTM Medium"
+
+#: src/AdminPage.php:254
+msgid "UTM term"
+msgstr "UTM Term"
+
+#: src/AdminPage.php:254
+msgid "UTM ID"
+msgstr "UTM ID"
+
+#: src/AdminPage.php:256
+msgid "Order pages"
+msgstr "Сторінки замовлень"
+
+#: src/AdminPage.php:256
+msgid "Previous order page"
+msgstr "Попередня сторінка замовлень"
+
+#: src/AdminPage.php:256
+msgid "Next order page"
+msgstr "Наступна сторінка замовлень"
+
+#: src/AttributionClassifier.php:59
+msgid "Other search engines"
+msgstr "Інші пошукові системи"
+
+#: src/AttributionClassifier.php:60
+msgid "Other social networks"
+msgstr "Інші соціальні мережі"
+
+#: src/AttributionClassifier.php:61
+msgid "Other referral sources"
+msgstr "Інші реферальні джерела"
+
+#: src/AttributionClassifier.php:62
+msgid "Direct traffic"
+msgstr "Прямі переходи"
+
+#: src/AttributionClassifier.php:63
+msgid "Admin dashboard"
+msgstr "Адміністративна панель"
+
+#: src/AttributionClassifier.php:64
+#: assets/admin.js:656
+msgid "Unknown source"
+msgstr "Невідоме джерело"
+
+#: src/AttributionClassifier.php:71
+msgid "Paid"
+msgstr "Рекламний"
+
+#: src/AttributionClassifier.php:72
+msgid "Organic search"
+msgstr "Органічний пошук"
+
+#: src/AttributionClassifier.php:74
+msgid "Referral"
+msgstr "Реферальний"
+
+#: src/AttributionClassifier.php:75
+msgid "Email"
+msgstr "Електронна пошта"
+
+#: src/AttributionClassifier.php:76
+msgid "Affiliate"
+msgstr "Партнерський"
+
+#: src/AttributionClassifier.php:77
+msgid "Direct"
+msgstr "Прямий"
+
+#: src/AttributionClassifier.php:78
+msgid "Administrative"
+msgstr "Адміністративний"
+
+#: src/AttributionClassifier.php:79
+msgid "Unknown channel"
+msgstr "Невідомий канал"
+
+#: src/Decimal.php:12
+msgid "The amount is outside the API’s safe precision range."
+msgstr "Сума поза безпечним діапазоном точності API."
+
+#: src/Decimal.php:15
+#: src/Decimal.php:17
+msgid "Invalid financial data."
+msgstr "Некоректні фінансові дані."
+
+#: src/Decimal.php:25
+msgid "The total is outside the safe numeric range."
+msgstr "Підсумок поза безпечним числовим діапазоном."
+
+#: src/Decimal.php:31
+msgid "Invalid calculation."
+msgstr "Некоректний розрахунок."
+
+#: src/DeviceType.php:15
+msgid "Mobile"
+msgstr "Мобільний"
+
+#: src/DeviceType.php:16
+msgid "Desktop"
+msgstr "Комп’ютер"
+
+#: src/DeviceType.php:17
+msgid "Tablet"
+msgstr "Планшет"
+
+#: src/DeviceType.php:18
+#: assets/admin.js:475
+msgid "Unknown device"
+msgstr "Невідомий"
+
+#: src/ReportController.php:24
+msgid "Your session has expired. Reload the page."
+msgstr "Сеанс завершився. Оновіть сторінку."
+
+#: src/ReportController.php:68
+msgid "The report could not be generated. Shorten the date range or contact an administrator."
+msgstr "Не вдалося сформувати звіт. Звузьте період або зверніться до адміністратора."
+
+#: src/ReportException.php:19
+msgid "Order data could not be read. The report was not generated."
+msgstr "Не вдалося прочитати дані замовлень. Звіт не сформовано."
+
+#: src/ReportLock.php:39
+msgid "Another analytics report is running. Try again after it finishes."
+msgstr "Інший аналітичний звіт уже формується. Спробуйте ще раз після завершення обробки."
+
+#: src/ReportLock.php:57
+msgid "The report could not be started safely. Contact an administrator."
+msgstr "Не вдалося підготувати безпечний запуск звіту. Зверніться до адміністратора."
+
+#: src/ReportRequest.php:22
+msgid "Invalid date range."
+msgstr "Некоректний період."
+
+#: src/ReportRequest.php:24
+msgid "Unknown date range."
+msgstr "Невідомий період."
+
+#: src/ReportRequest.php:27
+msgid "Check the date range. Future dates are unavailable."
+msgstr "Перевірте межі періоду. Майбутні дні недоступні."
+
+#: src/ReportRequest.php:30
+msgid "Select order statuses."
+msgstr "Виберіть статуси замовлень."
+
+#: src/ReportRequest.php:32
+msgid "Unknown order status."
+msgstr "Невідомий статус."
+
+#: src/ReportRequest.php:35
+msgid "Unknown source."
+msgstr "Невідоме джерело."
+
+#: src/ReportRequest.php:36
+msgid "Unknown channel."
+msgstr "Невідомий канал."
+
+#: src/ReportRequest.php:39
+msgid "Unknown device type."
+msgstr "Невідомий тип пристрою."
+
+#: src/ReportRequest.php:45
+msgid "Invalid UTM filter. Select a value from the list."
+msgstr "Некоректний фільтр UTM. Виберіть значення зі списку."
+
+#: src/ReportRequest.php:62
+#: src/ReportRequest.php:64
+msgid "Invalid date."
+msgstr "Некоректна дата."
+
+#: src/ReportService.php:22
+msgid "Insufficient PHP memory headroom. Shorten the date range or select fewer statuses."
+msgstr "Недостатньо резерву пам’яті PHP. Звузьте період або статуси."
+
+#: src/ReportService.php:25
+msgid "The report exceeded its memory budget. Shorten the date range or select fewer statuses."
+msgstr "Перевищено бюджет пам’яті звіту. Звузьте період або статуси."
+
+#: src/ReportService.php:29
+msgid "The report exceeded its time limit. Shorten the date range or select fewer statuses."
+msgstr "Перевищено час формування звіту. Звузьте період або статуси."
+
+#: src/ReportService.php:52
+msgid "Too many orders match the initial query. Shorten the date range or select fewer statuses."
+msgstr "Забагато замовлень у початковій вибірці. Звузьте період або статуси."
+
+#: src/ReportService.php:56
+msgid "The order ID selection was inconsistent. Generate the report again."
+msgstr "Нестабільна вибірка ID. Оновіть звіт."
+
+#: src/ReportService.php:89
+msgid "The order selection was inconsistent. Generate the report again."
+msgstr "Нестабільна вибірка. Оновіть звіт."
+
+#: src/ReportService.php:92
+msgid "Orders changed during the query. Generate the report again."
+msgstr "Замовлення змінилися під час читання. Оновіть звіт."
+
+#: src/ReportService.php:108
+msgid "Too many distinct UTM sources or channels. Shorten the date range or select fewer statuses."
+msgstr "Забагато різних джерел або каналів UTM. Звузьте період або статуси."
+
+#: src/ReportService.php:123
+msgid "Financial data could not be determined. The report was not generated."
+msgstr "Невизначені фінансові дані; звіт не сформовано."
+
+#: src/ReportService.php:145
+msgid "Some orders could not be read. Generate the report again."
+msgstr "Не всі замовлення прочитані. Оновіть звіт."
+
+#: src/ReportService.php:192
+msgid "The server could not prepare a valid response."
+msgstr "Сервер не зміг підготувати коректну відповідь."
+
+#: src/ReportService.php:195
+msgid "The report is too large. Shorten the date range or select fewer statuses."
+msgstr "Завеликий звіт. Звузьте період або статуси."
+
+#: src/WooOrderReader.php:43
+msgid "The order could not be read."
+msgstr "Не вдалося прочитати замовлення."
+
+#. translators: %s: Custom UTM medium.
+#: assets/admin.js:87
+#, js-format
+msgid "Unclassified (%s)"
+msgstr "Некласифікований (%s)"
+
+#: assets/admin.js:89
+msgid "Unavailable label"
+msgstr "Недоступна мітка"
+
+#: assets/admin.js:90
+msgid "No campaign"
+msgstr "Без кампанії"
+
+#: assets/admin.js:90
+msgid "No UTM content"
+msgstr "Без UTM-вмісту"
+
+#: assets/admin.js:90
+msgid "Missing"
+msgstr "Відсутній"
+
+#. translators: %s: Number of selected UTM filters.
+#: assets/admin.js:121
+#, js-format
+msgid "Selected: %s"
+msgstr "Вибрано: %s"
+
+#: assets/admin.js:121
+msgid "Report filtered"
+msgstr "Звіт відфільтровано"
+
+#. translators: %s: Selected UTM campaign.
+#: assets/admin.js:124
+#, js-format
+msgid "Campaign: %s"
+msgstr "Кампанія: %s"
+
+#. translators: %s: Selected UTM content label.
+#: assets/admin.js:124
+#, js-format
+msgid "Content: %s"
+msgstr "Вміст: %s"
+
+#. translators: %s: Description of the applied UTM filters.
+#: assets/admin.js:126
+#, js-format
+msgid "UTM filters applied to this report. %s."
+msgstr "У звіті діють UTM-фільтри. %s."
+
+#: assets/admin.js:127
+msgid "The previous report includes all UTM labels."
+msgstr "Попередній звіт охоплює всі UTM-мітки."
+
+#. translators: %s: Description of the selected UTM filters.
+#: assets/admin.js:129
+#, js-format
+msgid "Selected for the next report. %s."
+msgstr "Вибрано для нового звіту. %s."
+
+#: assets/admin.js:129
+msgid "UTM filters have been cleared in the form."
+msgstr "UTM-фільтри скинуто у формі."
+
+#: assets/admin.js:130
+msgid "Select “Generate report” to apply the changes."
+msgstr "Натисніть «Сформувати звіт», щоб застосувати зміни."
+
+#: assets/admin.js:173
+msgid "The server returned an invalid response. Try again later or contact an administrator."
+msgstr "Сервер повернув некоректну відповідь. Спробуйте пізніше або зверніться до адміністратора."
+
+#: assets/admin.js:183
+msgid "No statuses selected"
+msgstr "Статуси не вибрано"
+
+#. translators: %s: Number of selected order statuses.
+#: assets/admin.js:184
+#, js-format
+msgid "%s status selected"
+msgid_plural "%s statuses selected"
+msgstr[0] "Вибрано %s статус"
+msgstr[1] "Вибрано %s статуси"
+msgstr[2] "Вибрано %s статусів"
+
+#: assets/admin.js:212
+msgid "Select at least one status or choose “Select all”."
+msgstr "Виберіть хоча б один статус або натисніть «Вибрати всі»."
+
+#. translators: %s: Order count.
+#: assets/admin.js:243
+#, js-format
+msgid "%s order by source. Values are shown in the legend."
+msgid_plural "%s orders by source. Values are shown in the legend."
+msgstr[0] "Розподіл %s замовлення за джерелами. Значення наведено в легенді."
+msgstr[1] "Розподіл %s замовлень за джерелами. Значення наведено в легенді."
+msgstr[2] "Розподіл %s замовлень за джерелами. Значення наведено в легенді."
+
+#: assets/admin.js:260
+msgid "order"
+msgid_plural "orders"
+msgstr[0] "замовлення"
+msgstr[1] "замовлення"
+msgstr[2] "замовлень"
+
+#: assets/admin.js:261
+msgid "Sources: order counts and shares"
+msgstr "Джерела: кількість і частка замовлень"
+
+#: assets/admin.js:262
+msgid "No orders match the selected filters."
+msgstr "За вибраними фільтрами замовлень немає."
+
+#: assets/admin.js:280
+#: assets/admin.js:344
+msgid "No orders were found for the selected filters."
+msgstr "Замовлень за вибраними фільтрами немає."
+
+#: assets/admin.js:286
+#: assets/admin.js:363
+msgid "View"
+msgstr "Переглянути"
+
+#. translators: %s: Source or UTM group description.
+#: assets/admin.js:287
+#: assets/admin.js:366
+#, js-format
+msgid "View orders: %s"
+msgstr "Переглянути замовлення: %s"
+
+#. translators: %s: Filter label that is no longer available.
+#: assets/admin.js:307
+#, js-format
+msgid "%s (not in the current selection)"
+msgstr "%s (немає в поточній вибірці)"
+
+#: assets/admin.js:344
+msgid "This selection has no available UTM labels for this section."
+msgstr "У цій вибірці немає доступних UTM-міток для цього блоку."
+
+#. translators: %1$s: Current page. %2$s: Total pages.
+#: assets/admin.js:350
+#: assets/admin.js:437
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr "Сторінка %1$s з %2$s"
+
+#: assets/admin.js:425
+msgid "Other status"
+msgstr "Інший статус"
+
+#: assets/admin.js:435
+msgid "No orders found."
+msgstr "Замовлень немає."
+
+#. translators: %1$s: First visible order. %2$s: Last visible order. %3$s: Total orders.
+#: assets/admin.js:438
+#, js-format
+msgid "Showing %1$s–%2$s of %3$s order"
+msgid_plural "Showing %1$s–%2$s of %3$s orders"
+msgstr[0] "Показано %1$s–%2$s із %3$s замовлення"
+msgstr[1] "Показано %1$s–%2$s із %3$s замовлень"
+msgstr[2] "Показано %1$s–%2$s із %3$s замовлень"
+
+#: assets/admin.js:438
+msgid "No orders"
+msgstr "Немає замовлень"
+
+#: assets/admin.js:576
+msgid "The CSV could not be prepared. Generate the report again."
+msgstr "Не вдалося підготувати CSV. Сформуйте звіт повторно."
+
+#: assets/admin.js:599
+msgid "Generating report…"
+msgstr "Формуємо звіт…"
+
+#: assets/admin.js:621
+msgid "Filters changed while the report was being generated. Generate the report again."
+msgstr "Фільтри змінено під час формування. Сформуйте звіт повторно."
+
+#: assets/admin.js:654
+msgid "For the selected filters"
+msgstr "За вибраними фільтрами"
+
+#: assets/admin.js:655
+msgid "Orders with attribution data"
+msgstr "Замовлення з даними атрибуції"
+
+#. translators: %s: Order count.
+#: assets/admin.js:655
+#, js-format
+msgid "Share of %s order. The source may still be unknown."
+msgid_plural "Share of %s orders. The source may still be unknown."
+msgstr[0] "Частка від %s замовлення; джерело може лишатися невідомим"
+msgstr[1] "Частка від %s замовлень; джерело може лишатися невідомим"
+msgstr[2] "Частка від %s замовлень; джерело може лишатися невідомим"
+
+#. translators: %s: Percentage of orders.
+#: assets/admin.js:656
+#, js-format
+msgid "%s of selected orders"
+msgstr "%s від вибраних замовлень"
+
+#: assets/admin.js:662
+msgid "Total after refunds: 0"
+msgstr "Сума після повернень: 0"
+
+#: assets/admin.js:662
+msgid "Average order value: —"
+msgstr "Середній чек: —"
+
+#. translators: %s: Report generation date and time.
+#: assets/admin.js:672
+#, js-format
+msgid "Generated: %s. Generate the report again to see new changes."
+msgstr "Сформовано: %s. Щоб побачити нові зміни, сформуйте звіт ще раз."
+
+#. translators: %s: Count of orders with data quality warnings.
+#: assets/admin.js:673
+#, js-format
+msgid "%s order needs attention: attribution data is duplicated, invalid or conflicting, or refunds exceed the order total. The sources may be unknown."
+msgid_plural "%s orders need attention: attribution data is duplicated, invalid or conflicting, or refunds exceed the order total. The sources may be unknown."
+msgstr[0] "%s замовлення потребує уваги: дані про перехід повторюються, некоректні чи суперечливі або повернення перевищують суму замовлення. Такі джерела можуть бути невідомими."
+msgstr[1] "%s замовлення потребують уваги: дані про перехід повторюються, некоректні чи суперечливі або повернення перевищують суму замовлення. Такі джерела можуть бути невідомими."
+msgstr[2] "%s замовлень потребують уваги: дані про перехід повторюються, некоректні чи суперечливі або повернення перевищують суму замовлення. Такі джерела можуть бути невідомими."
+
+#. translators: %s: Filter labels that are not available in this report.
+#: assets/admin.js:674
+#, js-format
+msgid "The selected labels were kept but do not match the current filters: %s."
+msgstr "Вибрані мітки збережено, але поточним фільтрам не відповідають: %s."
+
+#: assets/admin.js
+msgid "Search options"
+msgstr "Пошук варіантів"
+
+#: assets/admin.js
+msgid "No matching options"
+msgstr "Немає відповідних варіантів"
+
+#: assets/admin.js
+msgid "Top source"
+msgstr "Провідне джерело"
+
+#: assets/admin.js
+msgid "Shared lead"
+msgstr "Спільне лідерство"
+
+#: assets/admin.js
+msgid "Open calendar"
+msgstr "Відкрити календар"
+
+#: assets/admin.js
+msgid "Month"
+msgstr "Місяць"
+
+#: assets/admin.js
+msgid "Year"
+msgstr "Рік"
+
+#: assets/admin.js
+msgid "UTM details"
+msgstr "Деталі UTM"
+
+#: assets/admin.js
+msgid "Scroll horizontally to see all UTM columns."
+msgstr "Прокрутіть таблицю горизонтально, щоб побачити всі стовпці UTM."
+
+#: assets/admin.js
+msgid "Resource monitor"
+msgstr "Монітор ресурсів"
+
+#: assets/admin.js
+msgid "Report generation is in progress."
+msgstr "Формування звіту триває."
+
+#: assets/admin.js
+msgid "Processing the report. Large selections may take longer."
+msgstr "Обробка звіту триває. Великі вибірки можуть потребувати більше часу."
+
+#: assets/admin.js
+msgid "Report generation is taking longer than usual."
+msgstr "Формування звіту триває довше, ніж зазвичай."
+
+#: assets/admin.js
+msgid "%s MiB"
+msgstr "%s МіБ"
+
+#: assets/admin.js
+msgid "%s s"
+msgstr "%s с"
+
+#: assets/admin.js
+msgid "Server processing time"
+msgstr "Час обробки на сервері"
+
+#: assets/admin.js
+msgid "Candidate orders"
+msgstr "Замовлення у вибірці"
+
+#: assets/admin.js
+msgid "Processed orders"
+msgstr "Оброблені замовлення"
+
+#: assets/admin.js
+msgid "Batches"
+msgstr "Пакети"
+
+#: assets/admin.js
+msgid "Batch size limit"
+msgstr "Ліміт розміру пакета"
+
+#: assets/admin.js
+msgid "SQL queries"
+msgstr "Запити SQL"
+
+#: assets/admin.js
+msgid "PHP request peak memory used"
+msgstr "Пікове використання пам’яті PHP-запиту"
+
+#: assets/admin.js
+msgid "Report memory growth"
+msgstr "Приріст пам’яті під час формування звіту"
+
+#: assets/admin.js
+msgid "Report memory growth budget"
+msgstr "Бюджет приросту пам’яті звіту"
+
+#: assets/admin.js
+msgid "PHP memory limit"
+msgstr "Ліміт пам’яті PHP"
+
+#: assets/admin.js
+msgid "Report time budget"
+msgstr "Бюджет часу звіту"
+
+#: assets/admin.js
+msgid "Candidate limit"
+msgstr "Ліміт замовлень у вибірці"
+
+#: assets/admin.js
+msgid "Response size"
+msgstr "Розмір відповіді"
+
+#: assets/admin.js
+msgid "Report JSON size limit"
+msgstr "Ліміт розміру JSON звіту"
+
+#: assets/admin.js
+msgid "Resource profile"
+msgstr "Ресурсний профіль"
+
+#: assets/admin.js
+msgid "Processing stage"
+msgstr "Етап обробки"
+
+#: assets/admin.js
+msgid "Failure code"
+msgstr "Код помилки"
+
+#: assets/admin.js
+msgid "External object cache"
+msgstr "Зовнішній кеш об’єктів"
+
+#: assets/admin.js
+msgid "Enabled"
+msgstr "Увімкнено"
+
+#: assets/admin.js
+msgid "Disabled"
+msgstr "Вимкнено"
+
+#: assets/admin.js
+msgid "Scroll to see more sources"
+msgstr "Прокрутіть, щоб побачити більше джерел"
+
+#. translators: %s: Number of matching orders.
+#: assets/admin.js
+#, javascript-format
+msgid "%s matching order"
+msgid_plural "%s matching orders"
+msgstr[0] "%s замовлення у вибірці"
+msgstr[1] "%s замовлення у вибірці"
+msgstr[2] "%s замовлень у вибірці"
+
+#: assets/admin.js
+msgid "Order trends"
+msgstr "Динаміка замовлень"
+
+#: assets/admin.js
+msgid "Metric"
+msgstr "Показник"
+
+#: assets/admin.js
+msgid "Group by"
+msgstr "Групування"
+
+#: assets/admin.js
+msgid "Day"
+msgstr "День"
+
+#: assets/admin.js
+msgid "Week"
+msgstr "Тиждень"
+
+#: assets/admin.js
+msgid "Currency"
+msgstr "Валюта"
+
+#: assets/admin.js
+msgid "Previous periods"
+msgstr "Попередні періоди"
+
+#: assets/admin.js
+msgid "Next periods"
+msgstr "Наступні періоди"
+
+#: assets/admin.js
+msgid "Jump to date"
+msgstr "Перейти до дати"
+
+#: assets/admin.js
+msgid "Period"
+msgstr "Період"
+
+#: assets/admin.js
+msgid "Value"
+msgstr "Значення"
+
+#: assets/admin.js
+msgid "View exact values"
+msgstr "Переглянути точні значення"
+
+#: assets/admin.js
+msgid "Daily Trend is unavailable for this report."
+msgstr "Для цього звіту динаміка замовлень недоступна."
+
+#: assets/admin.js
+msgctxt "CSV source"
+msgid "Other search engines"
+msgstr "Інші пошукові системи"
+
+#: assets/admin.js
+msgctxt "CSV source"
+msgid "Other social networks"
+msgstr "Інші соціальні мережі"
+
+#: assets/admin.js
+msgctxt "CSV source"
+msgid "Other referral sources"
+msgstr "Інші реферальні джерела"
+
+#: assets/admin.js
+msgctxt "CSV source"
+msgid "Direct traffic"
+msgstr "Прямі переходи"
+
+#: assets/admin.js
+msgctxt "CSV source"
+msgid "Admin dashboard"
+msgstr "Адміністративна панель"
+
+#: assets/admin.js
+msgctxt "CSV source"
+msgid "Unknown source"
+msgstr "Невідоме джерело"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Paid"
+msgstr "Рекламний"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Organic search"
+msgstr "Органічний пошук"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Social networks"
+msgstr "Соціальні мережі"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Referral"
+msgstr "Реферальний"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Email"
+msgstr "Електронна пошта"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Affiliate"
+msgstr "Партнерський"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Direct"
+msgstr "Прямий"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Administrative"
+msgstr "Адміністративний"
+
+#: assets/admin.js
+msgctxt "CSV channel"
+msgid "Unknown channel"
+msgstr "Невідомий канал"
+
+#: assets/admin.js
+msgctxt "CSV device"
+msgid "Mobile"
+msgstr "Мобільний"
+
+#: assets/admin.js
+msgctxt "CSV device"
+msgid "Desktop"
+msgstr "Комп’ютер"
+
+#: assets/admin.js
+msgctxt "CSV device"
+msgid "Tablet"
+msgstr "Планшет"
+
+#: assets/admin.js
+msgctxt "CSV device"
+msgid "Unknown device"
+msgstr "Невідомий"
+
+#: assets/admin.js
+#, javascript-format
+msgctxt "CSV channel"
+msgid "Unclassified (%s)"
+msgstr "Некласифікований (%s)"
+
+#: assets/admin.js
+msgctxt "CSV marker"
+msgid "⟦unavailable label⟧"
+msgstr "⟦недоступна мітка⟧"
+
+#: assets/admin.js
+msgctxt "CSV marker"
+msgid "Other status"
+msgstr "Інший статус"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Order total after refunds"
+msgstr "Сума замовлень після повернень"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Creation date and time"
+msgstr "Дата та час створення"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Total after refunds"
+msgstr "Сума після повернень"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Order count"
+msgstr "Кількість замовлень"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Source share, %"
+msgstr "Частка джерела, %"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Group share, %"
+msgstr "Частка групи, %"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Order ID"
+msgstr "ID замовлення"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "UTM campaign"
+msgstr "UTM-кампанія"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Average order value"
+msgstr "Середній чек"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Device type"
+msgstr "Тип пристрою"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "UTM Source"
+msgstr "UTM Source"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "UTM Medium"
+msgstr "UTM Medium"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "UTM content"
+msgstr "UTM-вміст"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "UTM Term"
+msgstr "UTM Term"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Source"
+msgstr "Джерело"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Currency"
+msgstr "Валюта"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Status"
+msgstr "Статус"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "UTM ID"
+msgstr "UTM ID"
+
+#: assets/admin.js
+msgctxt "CSV header"
+msgid "Channel"
+msgstr "Канал"

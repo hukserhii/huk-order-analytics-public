@@ -1,0 +1,38 @@
+# HUK Order Analytics for WooCommerce
+
+Read-only order analytics using WooCommerce's existing orders and native attribution data.
+
+**Beta: 0.9.0-beta.1.** This is prerelease source preparation, not an announced stable release. The planned stable version is 1.0.0. WordPress.org submission and the preferred slug `huk-order-analytics` have not been approved by the directory.
+
+## Features
+
+- Order counts, attribution coverage, unknown sources and Top Source, including ties.
+- Totals after recorded refunds and average order value, separated by currency without currency conversion.
+- Date, status, source, channel, device and UTM filters; campaign/content summaries and drill-down to orders.
+- All six native UTM fields, preserving long string IDs and leading zeros.
+- Order trends by day, week and month, with exact values, store timezone and WordPress week start.
+- Four CSV exports: Sources, Campaigns, UTM Content and Orders.
+- English interface and Ukrainian localization, including CSV headings and system labels.
+- Responsive administration interface and bounded, on-demand reporting with one active report per store.
+
+## Requirements and installation
+
+Use 64-bit PHP 8.3+, WordPress 7.0+ and WooCommerce 11.0+. Reporting requires the `manage_woocommerce` capability. Reliable writable local-file locking is required; unsupported locking fails closed. Shared/network filesystems and multi-node deployments are not qualified.
+
+The repository root is the plugin source: `huk-order-analytics.php`, `src/`, `assets/`, `languages/`, `readme.txt` and `LICENSE`. Install an approved package through WordPress, activate it with WooCommerce active, and open **WooCommerce > Order Analytics**. This repository preparation does not itself publish a release archive.
+
+Representative predecessor testing covered HPOS/CPT, Classic/Blocks, English/Ukrainian, PHP 8.3/8.4/8.5, MySQL 8.4 and MariaDB 11.4. That evidence is not a new qualification of every Beta/platform combination. PHP 8.6, MariaDB 10.11, Multisite, shared hosting and multi-node configurations remain unqualified. Minimum requirements are not a blanket promise of future-version compatibility.
+
+The exact Beta ZIP passed Plugin Check 2.2.0 and a focused English/Ukrainian smoke test on WordPress 7.2, WooCommerce 11.3.1, PHP 8.5.13 and MySQL 8.4.7 with legacy CPT storage. Reports, Order trends and all four CSV exports were checked in Chromium. This focused check does not replace full qualification across the target environments.
+
+## Privacy and limitations
+
+The plugin reads existing data; it does not collect attribution, change WooCommerce orders, add visitor tracking or send analytics to external services. There is no AI API or external analytics account dependency. Missing historical attribution cannot be recovered by this plugin.
+
+Reports and CSV can contain business-sensitive order IDs and merchant-defined UTM labels. Valid labels can contain personal data; validation is not anonymization. Protect downloaded exports. Interface preferences use browser localStorage; a local advisory lock file can remain after reports. See [readme.txt](readme.txt) for the full privacy and operational disclosures.
+
+## Security and license
+
+See [SECURITY.md](SECURITY.md) for reporting status and security boundaries. No active private vulnerability-reporting channel is claimed until configured and verified.
+
+GPL-2.0-or-later; see [LICENSE](LICENSE). Product brand: HUK Order Analytics. Author: [HUK](https://www.huk.com.ua/). Changes are recorded in [CHANGELOG.md](CHANGELOG.md).
