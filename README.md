@@ -2,7 +2,7 @@
 
 Read-only order analytics using WooCommerce's existing orders and native attribution data.
 
-**Beta: 0.9.0-beta.2.** This is prerelease software, not a stable release. The planned stable version is 1.0.0. WordPress.org submission and the preferred slug `huk-order-analytics` have not been approved by the directory.
+**Stable version: 1.0.0.** The first stable version follows successful beta testing within the tested scope. WordPress.org submission and the preferred slug `huk-order-analytics` have not been approved by the directory.
 
 ## Features
 
@@ -21,11 +21,15 @@ Use 64-bit PHP 8.3+, WordPress 7.0+ and WooCommerce 9.0+. Reporting requires the
 
 The repository root is the plugin source: `huk-order-analytics.php`, `src/`, `assets/`, `languages/`, `readme.txt` and `LICENSE`. Install an approved package through WordPress, activate it with WooCommerce active, and open **WooCommerce > Order Analytics**. Incompatible new activations are refused. If a dependency is downgraded after activation, reporting is blocked until compatibility is restored. Updating this source repository does not itself create a GitHub Release.
 
-Representative predecessor testing covered HPOS/CPT, Classic/Blocks, English/Ukrainian, PHP 8.3/8.4/8.5, MySQL 8.4 and MariaDB 11.4. That evidence is not a new qualification of every Beta/platform combination. PHP 8.6, MariaDB 10.11, Multisite, shared hosting and multi-node configurations remain unqualified. Minimum requirements are not a blanket promise of future-version compatibility.
+Representative predecessor testing covered HPOS/CPT, Classic/Blocks, English/Ukrainian, PHP 8.3/8.4/8.5, MySQL 8.4 and MariaDB 11.4. That evidence is not a new qualification of every version/platform combination. PHP 8.6, MariaDB 10.11, Multisite, shared hosting and multi-node configurations remain unqualified. Minimum requirements are not a blanket promise of future-version compatibility.
 
 The Beta 1 ZIP passed Plugin Check 2.2.0 and a focused English/Ukrainian smoke test on WordPress 7.2, WooCommerce 11.3.1, PHP 8.5.13 and MySQL 8.4.7 with legacy CPT storage. Reports, Order trends and all four CSV exports were checked in Chromium. This focused check does not replace full qualification across the target environments.
 
 Beta 2 targeted checks passed on WooCommerce 9.0.0 and 10.8.1 with WordPress 7.0, PHP 8.3 and MySQL 8.4, covering HPOS/CPT and English/Ukrainian. These checks covered reports, native UTM values and string IDs, Order trends, financial totals and all four CSV exports, including coexistence with Feriya Order Analytics 1.2.2. The packaged Beta 2 also passed focused installation/browser checks on WooCommerce 9.0.0, 10.8.1 and 11.3.1. Activation refusal below WooCommerce 9.0 and runtime blocking after downgrade were verified using 8.9.3. This is targeted evidence, not a blanket compatibility claim.
+
+The checked 1.0.0 installation ZIP passed Plugin Check 2.2.0, the official Readme Validator, PHP syntax checks and focused EN/UK browser smoke testing on WordPress 7.2, WooCommerce 11.3.1, PHP 8.5.13 and MySQL 8.4.7 with legacy CPT storage. Reports, Order trends and all four CSVs were checked; financial controls and CSV hashes remained unchanged. Earlier broader compatibility evidence remains historical. No full cross-platform qualification is claimed.
+
+Install the approved `huk-order-analytics-1.0.0.zip` through **Plugins > Add New > Upload Plugin**. Package size: **104,370 bytes**. SHA-256: `a06d5a61fd4473096c397486b15ee7e7f00f1a99cbe17aa0f902193e5c225740`.
 
 ## Privacy and limitations
 

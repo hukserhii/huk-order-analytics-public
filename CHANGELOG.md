@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.0 — First stable version, 2026-12-15
+
+- Prepare the first stable version following successful owner-accepted beta testing within the tested scope.
+- Retain read-only reporting, native six-field attribution, currency-separated totals after refunds, Order trends and four localized CSV exports.
+- Synchronize stable metadata and English/Ukrainian catalog headers without changing analytics, UI, resource safeguards or financial contracts.
+- Require WordPress 7.0+, WooCommerce 9.0+ and PHP 8.3+ (64-bit).
+- The installation ZIP passed Plugin Check, Readme Validator, PHP syntax checks and focused EN/UK smoke testing.
+
 ## 0.9.0-beta.2 — Beta source update, 2026-12-14
 
 - Support WooCommerce 9.0+; retain WordPress 7.0+ and 64-bit PHP 8.3+ requirements.

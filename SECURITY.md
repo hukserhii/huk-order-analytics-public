@@ -1,6 +1,6 @@
 # Security policy
 
-Version 0.9.0-beta.2 is prerelease software. No supported public stable release is announced.
+The current stable source version is **1.0.0**, following owner acceptance of beta testing. Recorded checks qualify only their stated environments and scenarios. Use the approved installation package for the version being reported.
 
 ## Reporting status
 

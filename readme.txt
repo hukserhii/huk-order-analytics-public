@@ -5,7 +5,7 @@ Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
 Requires Plugins: woocommerce
-Stable tag: 0.9.0-beta.2
+Stable tag: 1.0.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Read-only WooCommerce order analytics with native attribution, currency-separate
 
 HUK Order Analytics helps store administrators understand existing WooCommerce orders and their recorded marketing attribution. Reports are generated on request inside WooCommerce > Order Analytics.
 
-This is an unpublished beta candidate (0.9.0-beta.2), not an announced stable release. The preferred directory slug has not been reserved or approved by WordPress.org.
+This is the owner-approved 1.0.0 stable candidate. Public release publication and WordPress.org submission are separate steps. The preferred directory slug has not been reserved or approved by WordPress.org.
 
 The plugin reads WooCommerce data through its order APIs. It does not collect attribution, add tracking scripts or change orders. Reports depend on the data WooCommerce has already saved; missing attribution cannot be recovered retrospectively.
 
@@ -37,7 +37,7 @@ There is no advertising-cost import, multi-touch collector, external analytics a
 == Installation ==
 
 1. Use a 64-bit PHP 8.3 or later environment with WordPress 7.0 or later and WooCommerce 9.0 or later installed and active.
-2. For this development candidate, obtain the owner-approved plugin files and place the huk-order-analytics directory inside wp-content/plugins. A public release ZIP is not yet available.
+2. Obtain the approved installation ZIP and install it through Plugins > Add New > Upload Plugin, or place its huk-order-analytics directory inside wp-content/plugins.
 3. Activate HUK Order Analytics for WooCommerce through the WordPress Plugins screen.
 4. Open WooCommerce > Order Analytics using an account with the manage_woocommerce capability.
 5. Select the report period and filters, then select Generate report.
@@ -99,6 +99,11 @@ Store operators remain responsible for access permissions, lawful processing, up
 7. Mobile order cards with expandable UTM details.
 
 == Changelog ==
+
+= 1.0.0 =
+* Prepare the first stable version after owner acceptance of Beta 2 within the tested scope.
+* Retain read-only reporting, native attribution, currency-separated financial totals, Order trends and four localized CSV exports.
+* Require WordPress 7.0+, WooCommerce 9.0+ and 64-bit PHP 8.3+.
 
 = 0.9.0-beta.2 =
 * Support WooCommerce 9.0 or later with unchanged WordPress/PHP requirements.

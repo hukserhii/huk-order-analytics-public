@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HUK Order Analytics for WooCommerce
  * Description: Order analytics and marketing attribution for WooCommerce.
- * Version: 0.9.0-beta.2
+ * Version: 1.0.0
  * Author: HUK
  * Author URI: https://www.huk.com.ua/
  * License: GPL-2.0-or-later
@@ -17,7 +17,7 @@
 if (!defined('ABSPATH')) {
     exit;
 }
-define('HUK_ORDER_ANALYTICS_VERSION', '0.9.0-beta.2');
+define('HUK_ORDER_ANALYTICS_VERSION', '1.0.0');
 $huk_order_analytics_compatibility_issue = static function (): ?string {
     if (PHP_VERSION_ID < 80300 || PHP_INT_SIZE < 8 || version_compare((string) ($GLOBALS['wp_version'] ?? '0'), '7.0', '<')) {
         return 'environment';
