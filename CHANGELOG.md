@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 — Compliance and maintenance update, 2026-12-17
+
+- Sanitize report nonces before verification while retaining capability and input-type checks.
+- Create the default advisory-lock directory under the WordPress uploads base, with existing override support and atomic per-site locking.
+- Preserve bundled English/Ukrainian translations and prioritize installed WordPress PHP/JS language packs.
+- Refresh installation documentation and version metadata.
+- Plugin Check, Readme Validator, PHP syntax, targeted security/concurrency and EN/UK smoke checks passed. Financial totals and all four CSV exports remained unchanged.
+
 ## 1.0.0 — First stable version, 2026-12-15
 
 - Prepare the first stable version following successful owner-accepted beta testing within the tested scope.

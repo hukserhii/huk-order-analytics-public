@@ -10,15 +10,25 @@ final class ReportLock
 
     public static function acquire(): self
     {
-        $directory = WP_CONTENT_DIR;
         if (defined('HUK_ORDER_ANALYTICS_LOCK_DIRECTORY')) {
             $directory = HUK_ORDER_ANALYTICS_LOCK_DIRECTORY;
             if (!is_string($directory) || !path_is_absolute($directory)) {
                 throw self::unavailable();
             }
+        } else {
+            // Resolve only the upload base; monthly upload folders must not split the lock.
+            $uploads = wp_upload_dir(null, false);
+            $base = $uploads['basedir'] ?? null;
+            if (!empty($uploads['error']) || !is_string($base) || !path_is_absolute($base)) {
+                throw self::unavailable();
+            }
+            $directory = trailingslashit($base) . 'huk-order-analytics';
+            if (!is_dir($directory) && !wp_mkdir_p($directory) && !is_dir($directory)) {
+                throw self::unavailable();
+            }
         }
         $directory = realpath($directory);
-        if ($directory === false || !is_dir($directory)) {
+        if ($directory === false || !is_dir($directory) || !wp_is_writable($directory)) {
             throw self::unavailable();
         }
 

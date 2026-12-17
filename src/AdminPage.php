@@ -38,7 +38,7 @@ final class AdminPage
         $locale = determine_locale();
         $languagePack = WP_LANG_DIR . '/plugins/huk-order-analytics-' . $locale . '-' . md5('assets/admin.js') . '.json';
         wp_set_script_translations('huk-order-analytics', 'huk-order-analytics',
-            is_readable($languagePack) ? '' : dirname($this->file) . '/languages');
+            is_readable($languagePack) ? WP_LANG_DIR . '/plugins' : dirname($this->file) . '/languages');
         wp_localize_script('huk-order-analytics', 'hukOrderAnalytics', [
             'url' => admin_url('admin-ajax.php'), 'nonce' => wp_create_nonce(ReportController::ACTION),
             'locale' => $locale, 'weekStart' => (int) get_option('start_of_week'),

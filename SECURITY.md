@@ -1,6 +1,6 @@
 # Security policy
 
-The current stable source version is **1.0.0**, following owner acceptance of beta testing. Recorded checks qualify only their stated environments and scenarios. Use the approved installation package for the version being reported.
+The current source version is **1.0.1**. This maintenance update sanitizes report nonces before verification and uses the WordPress uploads base for its default advisory-lock directory. Recorded checks qualify only their stated environments and scenarios. Use the approved installation package for the version being reported.
 
 ## Reporting status
 
@@ -13,7 +13,7 @@ Do not disclose exploit details in public issues or attach credentials, real cus
 - Reports and exports require capabilities and nonces; a nonce alone is not authorization.
 - Detailed diagnostics additionally require administrative privileges, debug configuration and an explicit diagnostics request.
 - Existing order/attribution labels are untrusted input; escaping and CSV injection protection do not anonymize them.
-- Reports use bounded synchronous requests and a local advisory lock. No background analytics service, visitor tracking or external telemetry is introduced.
+- Reports use bounded synchronous requests and a local advisory lock in the dedicated uploads-base subdirectory by default. No background analytics service, visitor tracking or external telemetry is introduced.
 - Deactivation/deletion is not a mechanism for erasing WooCommerce orders, downloaded exports or browser preferences.
 
 Automated checks and targeted tests do not constitute a penetration-test certificate, full accessibility certification or a guarantee that all hosting configurations are supported.

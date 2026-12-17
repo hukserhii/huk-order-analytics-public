@@ -2,7 +2,7 @@
 
 Read-only order analytics using WooCommerce's existing orders and native attribution data.
 
-**Stable version: 1.0.0.** The first stable version follows successful beta testing within the tested scope. WordPress.org submission and the preferred slug `huk-order-analytics` have not been approved by the directory.
+**Current source version: 1.0.1.** This maintenance update addresses WordPress.org review feedback. The directory slug `huk-order-analytics` has been assigned; directory approval remains pending.
 
 ## Features
 
@@ -19,7 +19,7 @@ Read-only order analytics using WooCommerce's existing orders and native attribu
 
 Use 64-bit PHP 8.3+, WordPress 7.0+ and WooCommerce 9.0+. Reporting requires the `manage_woocommerce` capability. Reliable writable local-file locking is required; unsupported locking fails closed. Shared/network filesystems and multi-node deployments are not qualified.
 
-The repository root is the plugin source: `huk-order-analytics.php`, `src/`, `assets/`, `languages/`, `readme.txt` and `LICENSE`. Install an approved package through WordPress, activate it with WooCommerce active, and open **WooCommerce > Order Analytics**. Incompatible new activations are refused. If a dependency is downgraded after activation, reporting is blocked until compatibility is restored. Updating this source repository does not itself create a GitHub Release.
+The repository root is the plugin source: `huk-order-analytics.php`, `src/`, `assets/`, `languages/`, `readme.txt` and `LICENSE`. Install an approved package through WordPress, activate it with WooCommerce active, and open **WooCommerce > Order Analytics**. Incompatible new activations are refused. If a dependency is downgraded after activation, reporting is blocked until compatibility is restored. The default lock directory is `huk-order-analytics` under the WordPress uploads base directory. The existing `HUK_ORDER_ANALYTICS_LOCK_DIRECTORY` override remains supported. Allow any running report to finish before upgrading from 1.0.0 or changing the lock directory.
 
 Representative predecessor testing covered HPOS/CPT, Classic/Blocks, English/Ukrainian, PHP 8.3/8.4/8.5, MySQL 8.4 and MariaDB 11.4. That evidence is not a new qualification of every version/platform combination. PHP 8.6, MariaDB 10.11, Multisite, shared hosting and multi-node configurations remain unqualified. Minimum requirements are not a blanket promise of future-version compatibility.
 
@@ -29,7 +29,9 @@ Beta 2 targeted checks passed on WooCommerce 9.0.0 and 10.8.1 with WordPress 7.0
 
 The checked 1.0.0 installation ZIP passed Plugin Check 2.2.0, the official Readme Validator, PHP syntax checks and focused EN/UK browser smoke testing on WordPress 7.2, WooCommerce 11.3.1, PHP 8.5.13 and MySQL 8.4.7 with legacy CPT storage. Reports, Order trends and all four CSVs were checked; financial controls and CSV hashes remained unchanged. Earlier broader compatibility evidence remains historical. No full cross-platform qualification is claimed.
 
-Install the approved `huk-order-analytics-1.0.0.zip` through **Plugins > Add New > Upload Plugin**. Package size: **104,370 bytes**. SHA-256: `a06d5a61fd4473096c397486b15ee7e7f00f1a99cbe17aa0f902193e5c225740`.
+The checked 1.0.1 ZIP passed PHP syntax, nonce/authorization, concurrent report locking and crash recovery checks, PHP/JS language-pack precedence checks, Plugin Check and Readme Validator (0 errors, 0 warnings each). Focused English/Ukrainian smoke testing on WordPress 7.2, WooCommerce 11.3.1 and PHP 8.5.13 confirmed reports, Order trends, financial totals and all four CSV exports.
+
+Install the verified `huk-order-analytics-1.0.1.zip` through **Plugins > Add New > Upload Plugin** once its GitHub Release is published. Package size: **104,623 bytes**. SHA-256: `c9a4cae9c8ea778473db1263cecb8a20f91538d9e9a736cf79d6aa07408816ae`.
 
 ## Privacy and limitations
 

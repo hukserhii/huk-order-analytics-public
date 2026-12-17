@@ -5,7 +5,7 @@ Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,8 +14,6 @@ Read-only WooCommerce order analytics with native attribution, currency-separate
 == Description ==
 
 HUK Order Analytics helps store administrators understand existing WooCommerce orders and their recorded marketing attribution. Reports are generated on request inside WooCommerce > Order Analytics.
-
-This is the owner-approved 1.0.0 stable candidate. Public release publication and WordPress.org submission are separate steps. The preferred directory slug has not been reserved or approved by WordPress.org.
 
 The plugin reads WooCommerce data through its order APIs. It does not collect attribution, add tracking scripts or change orders. Reports depend on the data WooCommerce has already saved; missing attribution cannot be recovered retrospectively.
 
@@ -37,14 +35,14 @@ There is no advertising-cost import, multi-touch collector, external analytics a
 == Installation ==
 
 1. Use a 64-bit PHP 8.3 or later environment with WordPress 7.0 or later and WooCommerce 9.0 or later installed and active.
-2. Obtain the approved installation ZIP and install it through Plugins > Add New > Upload Plugin, or place its huk-order-analytics directory inside wp-content/plugins.
+2. Download the installation ZIP and install it through Plugins > Add New > Upload Plugin, or place its huk-order-analytics directory inside wp-content/plugins.
 3. Activate HUK Order Analytics for WooCommerce through the WordPress Plugins screen.
 4. Open WooCommerce > Order Analytics using an account with the manage_woocommerce capability.
 5. Select the report period and filters, then select Generate report.
 
 Activation validates compatibility before accepting a new activation. If an already-active installation becomes incompatible after a dependency downgrade, reporting is blocked and an administrative notice explains the requirement.
 
-The configured lock directory (wp-content by default) must support writable local files and reliable advisory flock locking. If safe locking is unavailable, report generation is refused. Multi-node hosting and arbitrary network filesystems are not qualified.
+The default lock directory is the huk-order-analytics subdirectory of the WordPress uploads base directory, independent of year and month. It is created when needed. Hosts may configure HUK_ORDER_ANALYTICS_LOCK_DIRECTORY as a trusted existing absolute directory dedicated to this installation. The directory must support writable local files and reliable advisory flock locking. If safe locking is unavailable, report generation is refused. Multi-node hosting and arbitrary network filesystems are not qualified.
 
 == Frequently Asked Questions ==
 
@@ -100,8 +98,13 @@ Store operators remain responsible for access permissions, lawful processing, up
 
 == Changelog ==
 
+= 1.0.1 =
+* Sanitize report nonces before verification.
+* Store empty advisory lock files in a dedicated uploads-base subdirectory while preserving safe concurrent report protection.
+* Retain bundled English/Ukrainian localization for standalone installations.
+
 = 1.0.0 =
-* Prepare the first stable version after owner acceptance of Beta 2 within the tested scope.
+* First stable release following beta testing.
 * Retain read-only reporting, native attribution, currency-separated financial totals, Order trends and four localized CSV exports.
 * Require WordPress 7.0+, WooCommerce 9.0+ and 64-bit PHP 8.3+.
 
@@ -113,7 +116,6 @@ Store operators remain responsible for access permissions, lawful processing, up
 = 0.9.0-beta.1 =
 * Beta version preparation following owner acceptance of Phase 8.
 * Existing functionality, requirements, UI and financial/CSV contracts are unchanged.
-* Release packaging and publication require separate approval.
 
 = 0.1.0-dev =
 * Independent HUK development baseline with read-only WooCommerce order reporting.

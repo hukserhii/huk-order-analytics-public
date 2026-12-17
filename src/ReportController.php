@@ -20,9 +20,9 @@ final class ReportController {
 			return;
 		}
 
-		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.Security.ValidatedSanitizedInput.MissingUnslash -- String shape is checked and wp_unslash plus wp_verify_nonce validate this nonce on the following line before any order read.
+		// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized, WordPress.Security.ValidatedSanitizedInput.MissingUnslash -- String shape is checked before unslashing, sanitizing and verifying the nonce on the following line, before any order read.
 		$nonce = $_POST['_ajax_nonce'] ?? null;
-		if ( ! is_string( $nonce ) || ! wp_verify_nonce( wp_unslash( $nonce ), self::ACTION ) ) {
+		if ( ! is_string( $nonce ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $nonce ) ), self::ACTION ) ) {
 			wp_send_json_error( array( 'message' => __('Your session has expired. Reload the page.', 'huk-order-analytics') ), 403 );
 			return;
 		}
