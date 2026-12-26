@@ -1,0 +1,1343 @@
+# Copyright (C) 2026 HUK
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: HUK Order Analytics for WooCommerce 1.0.3\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: huk-order-analytics\n"
+"PO-Revision-Date: 2026-12-26 10:10+0200\n"
+
+#. Plugin Name of the plugin
+#: huk-order-analytics.php
+msgid "HUK Order Analytics for WooCommerce"
+msgstr "HUK Order Analytics for WooCommerce"
+
+#. Description of the plugin
+#: huk-order-analytics.php
+msgid "Order analytics and marketing attribution for WooCommerce."
+msgstr "Analisi degli ordini e attribuzione di marketing per WooCommerce."
+
+#. Author of the plugin
+#: huk-order-analytics.php
+msgid "HUK"
+msgstr "HUK"
+
+#. Author URI of the plugin
+#: huk-order-analytics.php
+msgid "https://www.huk.com.ua/"
+msgstr "https://www.huk.com.ua/"
+
+#: huk-order-analytics.php:32
+msgid "HUK Order Analytics requires 64-bit PHP 8.3 or later and WordPress 6.8 or later."
+msgstr "HUK Order Analytics richiede PHP 8.3 o successivo a 64 bit e WordPress 6.8 o successivo."
+
+#: huk-order-analytics.php:33
+msgid "HUK Order Analytics requires WooCommerce 9.0 or later."
+msgstr "HUK Order Analytics richiede WooCommerce 9.0 o successivo."
+
+#: huk-order-analytics.php:40
+msgid "Plugin activation blocked"
+msgstr "Attivazione del plugin bloccata"
+
+#: src/AdminPage.php:16
+#: src/AdminPage.php:129
+msgid "Order Analytics"
+msgstr "Analisi degli ordini"
+
+#: src/AdminPage.php:54
+#: src/AttributionClassifier.php:73
+msgid "Social networks"
+msgstr "Social network"
+
+#: src/AdminPage.php:55
+msgid "Search engines"
+msgstr "Motori di ricerca"
+
+#: src/AdminPage.php:56
+msgid "AI platforms"
+msgstr "Piattaforme di IA"
+
+#: src/AdminPage.php:57
+msgid "Messaging platforms"
+msgstr "Piattaforme di messaggistica"
+
+#: src/AdminPage.php:58
+msgid "Video platforms"
+msgstr "Piattaforme video"
+
+#: src/AdminPage.php:60
+msgid "Other sources"
+msgstr "Altre origini"
+
+#: src/AdminPage.php:74
+#: src/AdminPage.php:191
+#: src/AdminPage.php:265
+#: src/AdminPage.php:283
+#: assets/admin.js:1256
+msgid "UTM content"
+msgstr "Contenuto UTM"
+
+#: src/AdminPage.php:74
+msgid "Campaign"
+msgstr "Campagna"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:167
+#: src/AdminPage.php:262
+#: src/AdminPage.php:283
+#: assets/admin.js:646
+#: assets/admin.js:925
+msgid "Source"
+msgstr "Origine"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:170
+#: src/AdminPage.php:283
+#: assets/admin.js:647
+#: assets/admin.js:926
+msgid "Channel"
+msgstr "Canale"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:244
+#: src/AdminPage.php:262
+#: assets/admin.js:634
+msgid "Count"
+msgstr "Numero"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:244
+#: src/AdminPage.php:262
+#: assets/admin.js:635
+msgid "Share"
+msgstr "Quota"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:283
+#: assets/admin.js:51
+#: assets/admin.js:640
+#: assets/admin.js:923
+#: assets/admin.js:1287
+msgid "Total after refunds"
+msgstr "Totale dopo i rimborsi"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:262
+#: assets/admin.js:641
+#: assets/admin.js:1287
+msgid "Average order value"
+msgstr "Valore medio dell’ordine"
+
+#: src/AdminPage.php:75
+#: src/AdminPage.php:262
+msgid "Details"
+msgstr "Dettagli"
+
+#: src/AdminPage.php:81
+#: src/AdminPage.php:256
+#: src/AdminPage.php:269
+msgid "Sort by"
+msgstr "Ordina per"
+
+#: src/AdminPage.php:82
+#: src/AdminPage.php:256
+msgid "Count ↓"
+msgstr "Numero ↓"
+
+#: src/AdminPage.php:83
+#: src/AdminPage.php:269
+msgid "Currency ↑, amount ↓"
+msgstr "Valuta ↑, importo ↓"
+
+#: src/AdminPage.php:84
+#: src/AdminPage.php:256
+msgid "Name ↑"
+msgstr "Nome ↑"
+
+#: src/AdminPage.php:86
+#: src/AdminPage.php:257
+msgid "Summary CSV"
+msgstr "Riepilogo CSV"
+
+#: src/AdminPage.php:99
+#: src/AdminPage.php:285
+#: assets/admin.js:510
+msgid "Previous"
+msgstr "Precedente"
+
+#: src/AdminPage.php:100
+#: src/AdminPage.php:285
+#: assets/admin.js:510
+msgid "Next"
+msgstr "Successiva"
+
+#: src/AdminPage.php:119
+#: src/ReportController.php:19
+msgid "You do not have permission to access this report."
+msgstr "Non hai il permesso di accedere a questo rapporto."
+
+#. translators: %s: store time zone.
+#: src/AdminPage.php:130
+#, php-format
+msgid "Orders by traffic source. Time zone: %s. All store languages."
+msgstr "Ordini per origine del traffico. Fuso orario: %s. Tutte le lingue del negozio."
+
+#: src/AdminPage.php:134
+msgid "Report filters"
+msgstr "Filtri del report"
+
+#: src/AdminPage.php:137
+msgid "Date range"
+msgstr "Intervallo di date"
+
+#: src/AdminPage.php:138
+#: assets/admin.js:555
+msgid "Today"
+msgstr "Oggi"
+
+#: src/AdminPage.php:138
+msgid "Yesterday"
+msgstr "Ieri"
+
+#: src/AdminPage.php:138
+msgid "Last 7 days"
+msgstr "Ultimi 7 giorni"
+
+#: src/AdminPage.php:138
+msgid "Last 30 days"
+msgstr "Ultimi 30 giorni"
+
+#: src/AdminPage.php:138
+msgid "Last 90 days"
+msgstr "Ultimi 90 giorni"
+
+#: src/AdminPage.php:138
+msgid "This month"
+msgstr "Questo mese"
+
+#: src/AdminPage.php:138
+msgid "Last month"
+msgstr "Il mese scorso"
+
+#: src/AdminPage.php:138
+msgid "This year"
+msgstr "Quest'anno"
+
+#: src/AdminPage.php:138
+msgid "Custom date range"
+msgstr "Intervallo di date personalizzato"
+
+#: src/AdminPage.php:142
+msgid "From"
+msgstr "Dal"
+
+#: src/AdminPage.php:143
+msgid "To"
+msgstr "Al"
+
+#: src/AdminPage.php:145
+msgid "Order statuses"
+msgstr "Stati degli ordini"
+
+#: src/AdminPage.php:152
+#: assets/admin.js:248
+msgid "All statuses"
+msgstr "Tutti gli stati"
+
+#: src/AdminPage.php:155
+msgid "Select all"
+msgstr "Seleziona tutto"
+
+#: src/AdminPage.php:156
+msgid "Clear all"
+msgstr "Deseleziona tutto"
+
+#: src/AdminPage.php:165
+msgid "You can select multiple statuses."
+msgstr "È possibile selezionare più stati."
+
+#: src/AdminPage.php:167
+msgid "All sources"
+msgstr "Tutte le origini"
+
+#: src/AdminPage.php:170
+msgid "All channels"
+msgstr "Tutti i canali"
+
+#: src/AdminPage.php:175
+msgid "Device type"
+msgstr "Tipo di dispositivo"
+
+#: src/AdminPage.php:175
+msgid "All devices"
+msgstr "Tutti i dispositivi"
+
+#: src/AdminPage.php:180
+msgid "Report view"
+msgstr "Vista del report"
+
+#: src/AdminPage.php:181
+msgid "Main report"
+msgstr "Report principale"
+
+#: src/AdminPage.php:182
+msgid "Main report + UTM campaigns"
+msgstr "Report principale + campagne UTM"
+
+#: src/AdminPage.php:183
+msgid "Main report + UTM content"
+msgstr "Report principale + contenuto UTM"
+
+#: src/AdminPage.php:184
+msgid "Full report with UTM"
+msgstr "Report completo con UTM"
+
+#: src/AdminPage.php:189
+msgid "Additional UTM filters"
+msgstr "Ulteriori filtri UTM"
+
+#: src/AdminPage.php:191
+#: src/AdminPage.php:283
+#: assets/admin.js:648
+#: assets/admin.js:1256
+msgid "UTM campaign"
+msgstr "Campagna UTM"
+
+#: src/AdminPage.php:191
+msgid "All campaigns"
+msgstr "Tutte le campagne"
+
+#: src/AdminPage.php:191
+msgid "Find a campaign"
+msgstr "Cerca una campagna"
+
+#: src/AdminPage.php:191
+msgid "All content"
+msgstr "Tutti i contenuti"
+
+#: src/AdminPage.php:191
+msgid "Find content"
+msgstr "Cerca contenuti"
+
+#: src/AdminPage.php:201
+msgid "Select labels and generate the report again to narrow the results. To view campaign content, select “Main report + UTM content” or “Full report with UTM”."
+msgstr "Seleziona le etichette e rigenera il report per restringere i risultati. Per vedere i contenuti della campagna, scegli «Report principale + contenuto UTM» o «Report completo con UTM»."
+
+#: src/AdminPage.php:203
+msgid "Clear UTM filters"
+msgstr "Azzera i filtri UTM"
+
+#: src/AdminPage.php:204
+msgid "Available UTM labels appear after you generate a report. All campaigns and content are included by default."
+msgstr "Le etichette UTM disponibili appaiono dopo la generazione del report. Per impostazione predefinita sono inclusi tutti i contenuti e tutte le campagne."
+
+#: src/AdminPage.php:208
+msgid "The initial query can match up to 10,000 orders. For large reports, shorten the date range or select fewer statuses."
+msgstr "La query iniziale può restituire fino a 10.000 ordini. Per i report di grandi dimensioni, riduci l’intervallo di date o seleziona meno stati."
+
+#: src/AdminPage.php:210
+msgid "Diagnostics for this request"
+msgstr "Diagnostica per questa richiesta"
+
+#: src/AdminPage.php:212
+msgid "Generate report"
+msgstr "Genera report"
+
+#: src/AdminPage.php:222
+msgid "Report by source"
+msgstr "Report per origine"
+
+#: src/AdminPage.php:223
+msgid "The previous report is displayed. Select “Generate report” to apply the changes and restore export."
+msgstr "È visualizzato il report precedente. Seleziona «Genera report» per applicare le modifiche e riattivare l’esportazione."
+
+#: src/AdminPage.php:227
+#: src/AdminPage.php:283
+#: assets/admin.js:50
+#: assets/admin.js:1263
+msgid "Orders"
+msgstr "Ordini"
+
+#: src/AdminPage.php:228
+msgid "What does attribution coverage mean?"
+msgstr "Che cosa indica la copertura dell’attribuzione?"
+
+#: src/AdminPage.php:228
+msgid "This is the share of orders with at least one stored attribution signal. The source may still be unknown."
+msgstr "È la quota di ordini con almeno un segnale di attribuzione salvato. L’origine può restare sconosciuta."
+
+#: src/AdminPage.php:231
+msgid "Order totals"
+msgstr "Totali degli ordini"
+
+#: src/AdminPage.php:232
+msgid "Includes shipping and taxes, minus recorded refunds. Each currency is shown separately."
+msgstr "Sono inclusi spedizione e imposte, al netto dei rimborsi registrati. Ogni valuta è mostrata separatamente."
+
+#: src/AdminPage.php:233
+msgid "Order totals do not represent payments received or profit. An order status does not confirm payment."
+msgstr "I totali dell'ordine non rappresentano i pagamenti ricevuti o il profitto. Lo stato dell'ordine non conferma il pagamento."
+
+#: src/AdminPage.php:239
+msgid "Breakdown by source"
+msgstr "Ripartizione per origine"
+
+#: src/AdminPage.php:242
+msgid "Orders by device"
+msgstr "Ordini per dispositivo"
+
+#: src/AdminPage.php:244
+#: src/AdminPage.php:283
+#: assets/admin.js:927
+msgid "Device"
+msgstr "Dispositivo"
+
+#: src/AdminPage.php:250
+#: assets/admin.js:48
+msgid "Order trends"
+msgstr "Andamento degli ordini"
+
+#: src/AdminPage.php:254
+msgid "Order sources"
+msgstr "Origini degli ordini"
+
+#: src/AdminPage.php:261
+msgid "Source statistics, horizontally scrollable"
+msgstr "Statistiche per origine con scorrimento orizzontale"
+
+#: src/AdminPage.php:262
+msgid "Order statistics by source, with currencies shown separately"
+msgstr "Statistiche degli ordini per origine, suddivise per valuta"
+
+#: src/AdminPage.php:262
+msgid "Order total after refunds"
+msgstr "Totale degli ordini dopo i rimborsi"
+
+#: src/AdminPage.php:264
+msgid "UTM campaigns"
+msgstr "Campagne UTM"
+
+#: src/AdminPage.php:267
+msgid "Order details"
+msgstr "Dettagli dell’ordine"
+
+#: src/AdminPage.php:269
+msgid "Date ↓"
+msgstr "Data ↓"
+
+#: src/AdminPage.php:269
+msgid "Order ID ↑"
+msgstr "ID ordine ↑"
+
+#: src/AdminPage.php:270
+msgid "Detailed CSV"
+msgstr "CSV dettagliato"
+
+#: src/AdminPage.php:274
+msgid "Source in order details"
+msgstr "Origine nei dettagli dell’ordine"
+
+#: src/AdminPage.php:274
+msgid "All report sources"
+msgstr "Tutte le origini del report"
+
+#: src/AdminPage.php:280
+msgid "Clear UTM drill-down"
+msgstr "Azzera la selezione UTM"
+
+#: src/AdminPage.php:282
+msgid "Orders, horizontally scrollable"
+msgstr "Ordini con scorrimento orizzontale"
+
+#: src/AdminPage.php:283
+msgid "Orders in the selected report"
+msgstr "Ordini del report selezionato"
+
+#: src/AdminPage.php:283
+msgid "Date"
+msgstr "Data"
+
+#: src/AdminPage.php:283
+msgid "Status"
+msgstr "Stato"
+
+#: src/AdminPage.php:283
+msgid "UTM source"
+msgstr "Origine UTM"
+
+#: src/AdminPage.php:283
+msgid "UTM medium"
+msgstr "Mezzo UTM"
+
+#: src/AdminPage.php:283
+msgid "UTM term"
+msgstr "Termine UTM"
+
+#: src/AdminPage.php:283
+msgid "UTM ID"
+msgstr "ID UTM"
+
+#: src/AdminPage.php:285
+msgid "Order pages"
+msgstr "Pagine degli ordini"
+
+#: src/AdminPage.php:285
+msgid "Previous order page"
+msgstr "Pagina precedente degli ordini"
+
+#: src/AdminPage.php:285
+msgid "Next order page"
+msgstr "Pagina successiva degli ordini"
+
+#: src/AdminPage.php:291
+msgid "Report diagnostics"
+msgstr "Diagnostica del report"
+
+#: src/AttributionClassifier.php:59
+msgid "Other search engines"
+msgstr "Altri motori di ricerca"
+
+#: src/AttributionClassifier.php:60
+msgid "Other social networks"
+msgstr "Altre reti sociali"
+
+#: src/AttributionClassifier.php:61
+msgid "Other referral sources"
+msgstr "Altre fonti di riferimento"
+
+#: src/AttributionClassifier.php:62
+msgid "Direct traffic"
+msgstr "Traffico diretto"
+
+#: src/AttributionClassifier.php:63
+msgid "Admin dashboard"
+msgstr "Bacheca di amministrazione"
+
+#: src/AttributionClassifier.php:64
+#: assets/admin.js:1265
+msgid "Unknown source"
+msgstr "Origine sconosciuta"
+
+#: src/AttributionClassifier.php:71
+msgid "Paid"
+msgstr "A pagamento"
+
+#: src/AttributionClassifier.php:72
+msgid "Organic search"
+msgstr "Ricerca organica"
+
+#: src/AttributionClassifier.php:74
+msgid "Referral"
+msgstr "Traffico da siti referenti"
+
+#: src/AttributionClassifier.php:75
+msgid "Email"
+msgstr "E-mail"
+
+#: src/AttributionClassifier.php:76
+msgid "Affiliate"
+msgstr "Affiliazione"
+
+#: src/AttributionClassifier.php:77
+msgid "Direct"
+msgstr "Diretto"
+
+#: src/AttributionClassifier.php:78
+msgid "Administrative"
+msgstr "Amministrativo"
+
+#: src/AttributionClassifier.php:79
+msgid "Unknown channel"
+msgstr "Canale sconosciuto"
+
+#: src/Decimal.php:13
+msgid "The amount is outside the API’s safe precision range."
+msgstr "L’importo supera i limiti di precisione sicura dell’API."
+
+#: src/Decimal.php:17
+#: src/Decimal.php:20
+msgid "Invalid financial data."
+msgstr "Dati finanziari non validi."
+
+#: src/Decimal.php:29
+msgid "The total is outside the safe numeric range."
+msgstr "Il totale è al di fuori della gamma numerica sicura."
+
+#: src/Decimal.php:36
+msgid "Invalid calculation."
+msgstr "Calcolo non valido."
+
+#: src/DeviceType.php:15
+msgid "Mobile"
+msgstr "Dispositivo mobile"
+
+#: src/DeviceType.php:16
+msgid "Desktop"
+msgstr "Computer"
+
+#: src/DeviceType.php:17
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/DeviceType.php:18
+#: assets/admin.js:985
+msgid "Unknown device"
+msgstr "Dispositivo sconosciuto"
+
+#: src/ReportController.php:26
+msgid "Your session has expired. Reload the page."
+msgstr "La tua sessione è scaduta. Ricarica la pagina."
+
+#: src/ReportController.php:71
+msgid "The report could not be generated. Shorten the date range or contact an administrator."
+msgstr "Impossibile generare il report. Riduci l’intervallo di date o contatta un amministratore."
+
+#: src/ReportException.php:19
+msgid "Order data could not be read. The report was not generated."
+msgstr "Impossibile leggere i dati degli ordini. Il report non è stato generato."
+
+#: src/ReportLock.php:53
+msgid "Another analytics report is running. Try again after it finishes."
+msgstr "È in corso la generazione di un altro report di analisi. Riprova al termine."
+
+#: src/ReportLock.php:73
+msgid "The report could not be started safely. Contact an administrator."
+msgstr "Impossibile avviare il report in sicurezza. Contatta un amministratore."
+
+#: src/ReportRequest.php:23
+msgid "Invalid date range."
+msgstr "Intervallo di date non valido."
+
+#: src/ReportRequest.php:26
+msgid "Unknown date range."
+msgstr "Intervallo di date sconosciuto."
+
+#: src/ReportRequest.php:30
+msgid "Check the date range. Future dates are unavailable."
+msgstr "Controlla l’intervallo di date. Le date future non sono disponibili."
+
+#: src/ReportRequest.php:34
+msgid "Select order statuses."
+msgstr "Seleziona gli stati degli ordini."
+
+#: src/ReportRequest.php:37
+msgid "Unknown order status."
+msgstr "Stato dell’ordine sconosciuto."
+
+#: src/ReportRequest.php:41
+msgid "Unknown source."
+msgstr "Origine sconosciuta."
+
+#: src/ReportRequest.php:43
+msgid "Unknown channel."
+msgstr "Canale sconosciuto."
+
+#: src/ReportRequest.php:47
+msgid "Unknown device type."
+msgstr "Tipo di dispositivo sconosciuto."
+
+#: src/ReportRequest.php:54
+msgid "Invalid UTM filter. Select a value from the list."
+msgstr "Filtro UTM non valido. Selezionare un valore dall'elenco."
+
+#: src/ReportRequest.php:72
+#: src/ReportRequest.php:75
+msgid "Invalid date."
+msgstr "Data non valida."
+
+#: src/ReportService.php:23
+msgid "Insufficient PHP memory headroom. Shorten the date range or select fewer statuses."
+msgstr "Memoria PHP disponibile insufficiente. Riduci l’intervallo di date o seleziona meno stati."
+
+#: src/ReportService.php:27
+msgid "The report exceeded its memory budget. Shorten the date range or select fewer statuses."
+msgstr "Il report ha superato il limite di memoria. Riduci l’intervallo di date o seleziona meno stati."
+
+#: src/ReportService.php:32
+msgid "The report exceeded its time limit. Shorten the date range or select fewer statuses."
+msgstr "Il report ha superato il limite di tempo. Riduci l’intervallo di date o seleziona meno stati."
+
+#: src/ReportService.php:56
+msgid "Too many orders match the initial query. Shorten the date range or select fewer statuses."
+msgstr "La query iniziale ha restituito troppi ordini. Riduci l’intervallo di date o seleziona meno stati."
+
+#: src/ReportService.php:61
+msgid "The order ID selection was inconsistent. Generate the report again."
+msgstr "La selezione degli ID degli ordini non era coerente. Rigenera il report."
+
+#: src/ReportService.php:94
+msgid "The order selection was inconsistent. Generate the report again."
+msgstr "La selezione degli ordini non era coerente. Rigenera il report."
+
+#: src/ReportService.php:97
+msgid "Orders changed during the query. Generate the report again."
+msgstr "Gli ordini sono cambiati durante la query. Rigenera il report."
+
+#: src/ReportService.php:113
+msgid "Too many distinct UTM sources or channels. Shorten the date range or select fewer statuses."
+msgstr "Troppe origini UTM o troppi canali distinti. Riduci l’intervallo di date o seleziona meno stati."
+
+#: src/ReportService.php:128
+msgid "Financial data could not be determined. The report was not generated."
+msgstr "Impossibile determinare i dati finanziari. Il report non è stato generato."
+
+#: src/ReportService.php:152
+msgid "Some orders could not be read. Generate the report again."
+msgstr "Impossibile leggere alcuni ordini. Rigenera il report."
+
+#: src/ReportService.php:201
+msgid "The server could not prepare a valid response."
+msgstr "Il server non poteva preparare una risposta valida."
+
+#: src/ReportService.php:205
+msgid "The report is too large. Shorten the date range or select fewer statuses."
+msgstr "Il report è troppo grande. Riduci l’intervallo di date o seleziona meno stati."
+
+#: src/WooOrderReader.php:44
+msgid "The order could not be read."
+msgstr "Impossibile leggere l’ordine."
+
+#: assets/admin.js:49
+msgid "Metric"
+msgstr "Metrica"
+
+#: assets/admin.js:52
+msgid "Group by"
+msgstr "Raggruppa per"
+
+#: assets/admin.js:53
+msgid "Day"
+msgstr "Giorno"
+
+#: assets/admin.js:54
+msgid "Week"
+msgstr "Settimana"
+
+#: assets/admin.js:55
+#: assets/admin.js:497
+msgid "Month"
+msgstr "Mese"
+
+#: assets/admin.js:56
+msgid "Currency"
+msgstr "Valuta"
+
+#: assets/admin.js:57
+msgid "Previous periods"
+msgstr "Periodi precedenti"
+
+#: assets/admin.js:58
+msgid "Next periods"
+msgstr "Prossimi periodi"
+
+#: assets/admin.js:59
+msgid "Jump to date"
+msgstr "Vai alla data"
+
+#: assets/admin.js:60
+msgid "Period"
+msgstr "Periodo"
+
+#: assets/admin.js:61
+msgid "Value"
+msgstr "Valore"
+
+#: assets/admin.js:62
+msgid "View exact values"
+msgstr "Visualizza i valori esatti"
+
+#: assets/admin.js:63
+msgid "Daily Trend is unavailable for this report."
+msgstr "L’andamento giornaliero non è disponibile per questo report."
+
+#: assets/admin.js:64
+#: assets/admin.js:673
+#: assets/admin.js:947
+msgid "No orders"
+msgstr "Nessun ordine"
+
+#. translators: %s: Custom UTM medium.
+#: assets/admin.js:132
+#, js-format
+msgid "Unclassified (%s)"
+msgstr "Non classificato (%s)"
+
+#: assets/admin.js:134
+msgid "Unavailable label"
+msgstr "Etichetta non disponibile"
+
+#: assets/admin.js:135
+msgid "No campaign"
+msgstr "Nessuna campagna"
+
+#: assets/admin.js:135
+msgid "No UTM content"
+msgstr "Nessun contenuto UTM"
+
+#: assets/admin.js:135
+msgid "Missing"
+msgstr "Mancante"
+
+#. translators: %s: Number of selected UTM filters.
+#: assets/admin.js:169
+#, js-format
+msgid "Selected: %s"
+msgstr "Selezione: %s"
+
+#: assets/admin.js:169
+msgid "Report filtered"
+msgstr "Report filtrato"
+
+#. translators: %s: Selected UTM campaign.
+#: assets/admin.js:172
+#, js-format
+msgid "Campaign: %s"
+msgstr "Campagna: %s"
+
+#. translators: %s: Selected UTM content label.
+#: assets/admin.js:172
+#, js-format
+msgid "Content: %s"
+msgstr "Contenuto: %s"
+
+#. translators: %s: Description of the applied UTM filters.
+#: assets/admin.js:174
+#, js-format
+msgid "UTM filters applied to this report. %s."
+msgstr "Filtri UTM applicati a questo report: %s."
+
+#: assets/admin.js:175
+msgid "The previous report includes all UTM labels."
+msgstr "Il report precedente include tutte le etichette UTM."
+
+#. translators: %s: Description of the selected UTM filters.
+#: assets/admin.js:177
+#, js-format
+msgid "Selected for the next report. %s."
+msgstr "Selezione per il prossimo report: %s."
+
+#: assets/admin.js:177
+msgid "UTM filters have been cleared in the form."
+msgstr "I filtri UTM sono stati cancellati nel modulo."
+
+#: assets/admin.js:178
+msgid "Select “Generate report” to apply the changes."
+msgstr "Seleziona «Genera report» per applicare le modifiche."
+
+#: assets/admin.js:236
+msgid "The server returned an invalid response. Try again later or contact an administrator."
+msgstr "Il server ha restituito una risposta non valida. Riprova più tardi o contatta un amministratore."
+
+#: assets/admin.js:238
+msgid "Resource monitor"
+msgstr "Monitor di risorse"
+
+#: assets/admin.js:247
+msgid "No statuses selected"
+msgstr "Nessuno stato selezionato"
+
+#. translators: %s: Number of selected order statuses.
+#: assets/admin.js:248
+#, js-format
+msgid "%s status selected"
+msgid_plural "%s statuses selected"
+msgstr[0] "%s stato selezionato"
+msgstr[1] "%s stati selezionati"
+
+#: assets/admin.js:276
+msgid "Select at least one status or choose “Select all”."
+msgstr "Seleziona almeno uno stato o scegli «Seleziona tutto»."
+
+#: assets/admin.js:355
+msgid "Search options"
+msgstr "Opzioni di ricerca"
+
+#: assets/admin.js:407
+msgid "No matching options"
+msgstr "Nessuna opzione corrispondente"
+
+#: assets/admin.js:502
+msgid "Year"
+msgstr "Anno"
+
+#: assets/admin.js:583
+msgid "Scroll horizontally to see all UTM columns."
+msgstr "Scorrere orizzontalmente per vedere tutte le colonne UTM."
+
+#: assets/admin.js:651
+#: assets/admin.js:755
+#: assets/admin.js:834
+msgid "View"
+msgstr "Visualizza"
+
+#: assets/admin.js:664
+msgid "Top source"
+msgstr "Origine principale"
+
+#: assets/admin.js:668
+msgid "Shared lead"
+msgstr "Primo posto a pari merito"
+
+#. translators: %s: Order count.
+#: assets/admin.js:687
+#, js-format
+msgid "%s order by source. Values are shown in the legend."
+msgid_plural "%s orders by source. Values are shown in the legend."
+msgstr[0] "%s ordine per origine. I valori sono riportati nella legenda."
+msgstr[1] "%s ordini per origine. I valori sono riportati nella legenda."
+
+#: assets/admin.js:704
+msgid "order"
+msgid_plural "orders"
+msgstr[0] "ordine"
+msgstr[1] "ordini"
+
+#: assets/admin.js:705
+msgid "Sources: order counts and shares"
+msgstr "Origini: numero e quota degli ordini"
+
+#: assets/admin.js:709
+msgid "No orders match the selected filters."
+msgstr "Nessun ordine corrisponde ai filtri selezionati."
+
+#: assets/admin.js:728
+msgid "Scroll to see more sources"
+msgstr "Scorri per vedere altre origini"
+
+#: assets/admin.js:747
+#: assets/admin.js:814
+msgid "No orders were found for the selected filters."
+msgstr "Nessun ordine trovato per i filtri selezionati."
+
+#. translators: %s: Source or UTM group description.
+#: assets/admin.js:756
+#: assets/admin.js:837
+#, js-format
+msgid "View orders: %s"
+msgstr "Visualizza ordini: %s"
+
+#. translators: %s: Filter label that is no longer available.
+#: assets/admin.js:777
+#, js-format
+msgid "%s (not in the current selection)"
+msgstr "%s (fuori dalla selezione attuale)"
+
+#: assets/admin.js:814
+msgid "This selection has no available UTM labels for this section."
+msgstr "Questa selezione non ha etichette UTM disponibili per questa sezione."
+
+#. translators: %1$s: Current page. %2$s: Total pages.
+#: assets/admin.js:820
+#: assets/admin.js:946
+#, js-format
+msgid "Page %1$s of %2$s"
+msgstr "Pagina %1$s di %2$s"
+
+#. translators: %s: Number of matching orders.
+#: assets/admin.js:889
+#, js-format
+msgid "%s matching order"
+msgid_plural "%s matching orders"
+msgstr[0] "%s ordine corrispondente"
+msgstr[1] "%s ordini corrispondenti"
+
+#: assets/admin.js:907
+msgid "Other status"
+msgstr "Altro stato"
+
+#: assets/admin.js:929
+msgid "UTM details"
+msgstr "Dettagli UTM"
+
+#: assets/admin.js:941
+msgid "No orders found."
+msgstr "Nessun ordine trovato."
+
+#. translators: %1$s: First visible order. %2$s: Last visible order. %3$s: Total orders.
+#: assets/admin.js:947
+#, js-format
+msgid "Showing %1$s–%2$s of %3$s order"
+msgid_plural "Showing %1$s–%2$s of %3$s orders"
+msgstr[0] "Risultati %1$s–%2$s su %3$s ordine"
+msgstr[1] "Risultati %1$s–%2$s su %3$s ordini"
+
+#: assets/admin.js:1012
+msgctxt "CSV source"
+msgid "Other search engines"
+msgstr "Altri motori di ricerca"
+
+#: assets/admin.js:1013
+msgctxt "CSV source"
+msgid "Other social networks"
+msgstr "Altre reti sociali"
+
+#: assets/admin.js:1014
+msgctxt "CSV source"
+msgid "Other referral sources"
+msgstr "Altre fonti di riferimento"
+
+#: assets/admin.js:1015
+msgctxt "CSV source"
+msgid "Direct traffic"
+msgstr "Traffico diretto"
+
+#: assets/admin.js:1016
+msgctxt "CSV source"
+msgid "Admin dashboard"
+msgstr "Bacheca di amministrazione"
+
+#: assets/admin.js:1017
+msgctxt "CSV source"
+msgid "Unknown source"
+msgstr "Origine sconosciuta"
+
+#: assets/admin.js:1020
+msgctxt "CSV channel"
+msgid "Paid"
+msgstr "A pagamento"
+
+#: assets/admin.js:1021
+msgctxt "CSV channel"
+msgid "Organic search"
+msgstr "Ricerca organica"
+
+#: assets/admin.js:1022
+msgctxt "CSV channel"
+msgid "Social networks"
+msgstr "Social network"
+
+#: assets/admin.js:1023
+msgctxt "CSV channel"
+msgid "Referral"
+msgstr "Traffico da siti referenti"
+
+#: assets/admin.js:1024
+msgctxt "CSV channel"
+msgid "Email"
+msgstr "E-mail"
+
+#: assets/admin.js:1025
+msgctxt "CSV channel"
+msgid "Affiliate"
+msgstr "Affiliazione"
+
+#: assets/admin.js:1026
+msgctxt "CSV channel"
+msgid "Direct"
+msgstr "Diretto"
+
+#: assets/admin.js:1027
+msgctxt "CSV channel"
+msgid "Administrative"
+msgstr "Amministrativo"
+
+#: assets/admin.js:1028
+msgctxt "CSV channel"
+msgid "Unknown channel"
+msgstr "Canale sconosciuto"
+
+#: assets/admin.js:1031
+msgctxt "CSV device"
+msgid "Mobile"
+msgstr "Dispositivo mobile"
+
+#: assets/admin.js:1032
+msgctxt "CSV device"
+msgid "Desktop"
+msgstr "Computer"
+
+#: assets/admin.js:1033
+msgctxt "CSV device"
+msgid "Tablet"
+msgstr "Tablet"
+
+#: assets/admin.js:1034
+msgctxt "CSV device"
+msgid "Unknown device"
+msgstr "Dispositivo sconosciuto"
+
+#: assets/admin.js:1038
+#, js-format
+msgctxt "CSV channel"
+msgid "Unclassified (%s)"
+msgstr "Non classificato (%s)"
+
+#: assets/admin.js:1053
+msgctxt "CSV marker"
+msgid "⟦unavailable label⟧"
+msgstr "⟦Etichetta non disponibile⟧"
+
+#: assets/admin.js:1064
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "UTM content"
+msgstr "Contenuto UTM"
+
+#: assets/admin.js:1064
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "UTM campaign"
+msgstr "Campagna UTM"
+
+#: assets/admin.js:1064
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Source"
+msgstr "Origine"
+
+#: assets/admin.js:1065
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Channel"
+msgstr "Canale"
+
+#: assets/admin.js:1065
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "Currency"
+msgstr "Valuta"
+
+#: assets/admin.js:1065
+msgctxt "CSV header"
+msgid "Order count"
+msgstr "Numero di ordini"
+
+#: assets/admin.js:1065
+msgctxt "CSV header"
+msgid "Source share, %"
+msgstr "Quota dell’origine, %"
+
+#: assets/admin.js:1065
+msgctxt "CSV header"
+msgid "Group share, %"
+msgstr "Quota del gruppo, %"
+
+#: assets/admin.js:1066
+msgctxt "CSV header"
+msgid "Order total after refunds"
+msgstr "Totale degli ordini dopo i rimborsi"
+
+#: assets/admin.js:1066
+msgctxt "CSV header"
+msgid "Average order value"
+msgstr "Valore medio dell’ordine"
+
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Order ID"
+msgstr "ID ordine"
+
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Creation date and time"
+msgstr "Data e ora di creazione"
+
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Status"
+msgstr "Stato"
+
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Device type"
+msgstr "Tipo di dispositivo"
+
+#: assets/admin.js:1067
+msgctxt "CSV header"
+msgid "Total after refunds"
+msgstr "Totale dopo i rimborsi"
+
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "UTM Source"
+msgstr "Origine UTM"
+
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "UTM Medium"
+msgstr "Mezzo UTM"
+
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "UTM Term"
+msgstr "Termine UTM"
+
+#: assets/admin.js:1068
+msgctxt "CSV header"
+msgid "UTM ID"
+msgstr "ID UTM"
+
+#: assets/admin.js:1087
+msgctxt "CSV marker"
+msgid "Other status"
+msgstr "Altro stato"
+
+#: assets/admin.js:1105
+msgid "The CSV could not be prepared. Generate the report again."
+msgstr "Impossibile preparare il CSV. Rigenera il report."
+
+#: assets/admin.js:1126
+msgid "Generating report…"
+msgstr "Generazione del report…"
+
+#: assets/admin.js:1127
+msgid "Report generation is in progress."
+msgstr "Generazione del report in corso."
+
+#: assets/admin.js:1128
+msgid "Processing the report. Large selections may take longer."
+msgstr "Elaborazione del report. Le selezioni più ampie possono richiedere più tempo."
+
+#: assets/admin.js:1129
+msgid "Report generation is taking longer than usual."
+msgstr "La generazione del report richiede più tempo del solito."
+
+#. translators: %s: Number of mebibytes.
+#: assets/admin.js:1155
+#, js-format
+msgid "%s MiB"
+msgstr "%s MiB"
+
+#. translators: %s: Time in seconds.
+#: assets/admin.js:1158
+#, js-format
+msgid "%s s"
+msgstr "%s s"
+
+#: assets/admin.js:1161
+msgid "Server processing time"
+msgstr "Tempo di elaborazione del server"
+
+#: assets/admin.js:1162
+msgid "Candidate orders"
+msgstr "Ordini da verificare"
+
+#: assets/admin.js:1163
+msgid "Processed orders"
+msgstr "Ordini elaborati"
+
+#: assets/admin.js:1164
+msgid "Batches"
+msgstr "Lotti"
+
+#: assets/admin.js:1165
+msgid "Batch size limit"
+msgstr "Dimensione massima del lotto"
+
+#: assets/admin.js:1166
+msgid "SQL queries"
+msgstr "Query SQL"
+
+#: assets/admin.js:1167
+msgid "PHP request peak memory used"
+msgstr "Picco di memoria della richiesta PHP"
+
+#: assets/admin.js:1168
+msgid "Report memory growth"
+msgstr "Aumento della memoria usata dal report"
+
+#: assets/admin.js:1169
+msgid "Report memory growth budget"
+msgstr "Limite di memoria aggiuntiva per il report"
+
+#: assets/admin.js:1170
+msgid "PHP memory limit"
+msgstr "Limite di memoria PHP"
+
+#: assets/admin.js:1171
+msgid "Report time budget"
+msgstr "Tempo massimo per il report"
+
+#: assets/admin.js:1172
+msgid "Candidate limit"
+msgstr "Limite di ordini da verificare"
+
+#: assets/admin.js:1173
+msgid "Response size"
+msgstr "Dimensione della risposta"
+
+#: assets/admin.js:1174
+msgid "Report JSON size limit"
+msgstr "Dimensione massima del report JSON"
+
+#: assets/admin.js:1175
+msgid "Resource profile"
+msgstr "Profilo delle risorse"
+
+#: assets/admin.js:1176
+msgid "Processing stage"
+msgstr "Fase di lavorazione"
+
+#: assets/admin.js:1177
+msgid "Failure code"
+msgstr "Codice di errore"
+
+#: assets/admin.js:1180
+msgid "External object cache"
+msgstr "Cache degli oggetti esterno"
+
+#: assets/admin.js:1181
+msgid "Enabled"
+msgstr "Attiva"
+
+#: assets/admin.js:1181
+msgid "Disabled"
+msgstr "Disattiva"
+
+#: assets/admin.js:1232
+msgid "Filters changed while the report was being generated. Generate the report again."
+msgstr "I filtri sono cambiati durante la generazione del report. Rigenera il report."
+
+#: assets/admin.js:1263
+msgid "For the selected filters"
+msgstr "Per i filtri selezionati"
+
+#: assets/admin.js:1264
+msgid "Orders with attribution data"
+msgstr "Ordini con dati di attribuzione"
+
+#. translators: %s: Order count.
+#: assets/admin.js:1264
+#, js-format
+msgid "Share of %s order. The source may still be unknown."
+msgid_plural "Share of %s orders. The source may still be unknown."
+msgstr[0] "Quota della selezione (%s ordine). L’origine può restare sconosciuta."
+msgstr[1] "Quota della selezione (%s ordini). L’origine può restare sconosciuta."
+
+#. translators: %s: Percentage of orders.
+#: assets/admin.js:1265
+#, js-format
+msgid "%s of selected orders"
+msgstr "%s degli ordini selezionati"
+
+#: assets/admin.js:1279
+msgid "Total after refunds: 0"
+msgstr "Totale dopo i rimborsi: 0"
+
+#: assets/admin.js:1279
+msgid "Average order value: —"
+msgstr "Valore medio dell’ordine: —"
+
+#. translators: %s: Report generation date and time.
+#: assets/admin.js:1297
+#, js-format
+msgid "Generated: %s. Generate the report again to see new changes."
+msgstr "Generato: %s. Rigenera il report per vedere le modifiche."
+
+#. translators: %s: Count of orders with data quality warnings.
+#: assets/admin.js:1298
+#, js-format
+msgid "%s order needs attention: attribution data is duplicated, invalid or conflicting, or refunds exceed the order total. The sources may be unknown."
+msgid_plural "%s orders need attention: attribution data is duplicated, invalid or conflicting, or refunds exceed the order total. The sources may be unknown."
+msgstr[0] "Da verificare (%s ordine). I dati di attribuzione sono duplicati, non validi o in conflitto oppure i rimborsi superano il totale dell’ordine. Le origini possono essere sconosciute."
+msgstr[1] "Da verificare (%s ordini). I dati di attribuzione sono duplicati, non validi o in conflitto oppure i rimborsi superano il totale dell’ordine. Le origini possono essere sconosciute."
+
+#. translators: %s: Filter labels that are not available in this report.
+#: assets/admin.js:1299
+#, js-format
+msgid "The selected labels were kept but do not match the current filters: %s."
+msgstr "Le etichette mantenute non corrispondono ai filtri attuali: %s."

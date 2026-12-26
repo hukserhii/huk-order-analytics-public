@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3 — Multilingual update
+
+- Add German, Spanish, French, Italian, Polish and Brazilian Portuguese to the English and Ukrainian interface.
+- Localize report filters, diagnostics, chart controls, CSV headings and system labels. Preserve original UTM values, currency codes and order identifiers.
+- Keep installed WordPress language packs ahead of the bundled translations. System requirements, financial calculations and attribution rules are unchanged.
+
 ## 1.0.2 — WordPress compatibility and localization
 
 - Lower the minimum WordPress version to 6.8 for activation and reporting. Keep the WooCommerce 9.0 and 64-bit PHP 8.3 minimums.

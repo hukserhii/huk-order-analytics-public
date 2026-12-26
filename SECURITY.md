@@ -1,6 +1,6 @@
 # Security policy
 
-The current source version is **1.0.2**. It requires WordPress 6.8 or later, WooCommerce 9.0 or later and 64-bit PHP 8.3 or later. Use maintained, patched versions of all three. If a downgrade leaves a dependency below its minimum, the plugin blocks reporting until compatibility is restored. Include the exact plugin and platform versions when reporting a problem.
+The current source version is **1.0.3**. It requires WordPress 6.8 or later, WooCommerce 9.0 or later and 64-bit PHP 8.3 or later. Use maintained, patched versions of all three. If a downgrade leaves a dependency below its minimum, the plugin blocks reporting until compatibility is restored. Include the exact plugin and platform versions when reporting a problem.
 
 ## Reporting status
 

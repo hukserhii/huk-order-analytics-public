@@ -2,7 +2,7 @@
 
 Read-only order analytics using WooCommerce's existing orders and native attribution data.
 
-**Current source version 1.0.2** lowers the WordPress minimum to 6.8 and refreshes the Ukrainian translation.
+**Version 1.0.3** adds six translations. The dashboard, CSV headings and system labels now follow the WordPress user language in eight languages.
 
 **Developed by:** [HUK — WordPress & WooCommerce Development](https://www.huk.com.ua/en/)
 
@@ -16,7 +16,7 @@ Read-only order analytics using WooCommerce's existing orders and native attribu
 - All six native UTM fields, preserving long string IDs and leading zeros.
 - Order trends by day, week and month, with exact values, store timezone and WordPress week start.
 - Four CSV exports: Sources, Campaigns, UTM Content and Orders.
-- English interface and Ukrainian localization, including CSV headings and system labels.
+- English, Ukrainian, German, Spanish, French, Italian, Polish and Brazilian Portuguese. Installed WordPress language packs take priority over bundled translations. Original UTM values stay unchanged.
 - Responsive administration interface and bounded, on-demand reporting with one active report per store.
 
 ## Requirements and installation
@@ -25,11 +25,11 @@ Use 64-bit PHP 8.3+, WordPress 6.8+ and a compatible WooCommerce version startin
 
 The repository root is the plugin source: `huk-order-analytics.php`, `src/`, `assets/`, `languages/`, `readme.txt` and `LICENSE`. Install an approved package through WordPress, activate it with WooCommerce active, and open **WooCommerce > Order Analytics**. Incompatible new activations are refused. If a dependency is downgraded after activation, reporting is blocked until compatibility is restored. The default lock directory is `huk-order-analytics` under the WordPress uploads base directory. The existing `HUK_ORDER_ANALYTICS_LOCK_DIRECTORY` override remains supported. Allow any running report to finish before upgrading from 1.0.0 or changing the lock directory.
 
-## Version 1.0.2 verification
+## Version 1.0.3 verification
 
-The installation package passed focused tests on WordPress 6.8 with WooCommerce 10.4.3 and legacy order storage, and WordPress 7.2 with WooCommerce 11.3.1 and HPOS. Both configurations used PHP 8.3 and MariaDB 11.4. WordPress 6.7.12 refused activation. Chromium checks covered English and Ukrainian on desktop and emulated mobile screens, including refund totals, Order trends and all four CSV exports. These checks cover the listed configurations only.
+The installation ZIP passed checks on WordPress 7.2 with WooCommerce 11.3.1, PHP 8.3 and MariaDB 11.4 using HPOS. Chromium tests covered all eight languages on desktop and emulated mobile screens. For each language, the four CSV exports matched byte for byte across both screen sizes. The tests also checked totals after refunds, attribution and the Order trends chart.
 
-When available, use the installation package `huk-order-analytics-1.0.2.zip` from [GitHub Releases](https://github.com/hukserhii/huk-order-analytics-public/releases). The verified ZIP contains 27 files and is 105,133 bytes. Its SHA-256 is `f102b4ed47311b9996910e8d1efa121cd931b26bb660299822ffa993645e12a0`.
+When available, use the installation package `huk-order-analytics-1.0.3.zip` from [GitHub Releases](https://github.com/hukserhii/huk-order-analytics-public/releases). The verified ZIP contains 45 files and is 226,586 bytes. Its SHA-256 is `179d39debd1796aa5b220d5a202cbe1fc3d92718304bfed6eba4543e14aa3f3d`.
 
 ## Privacy and limitations
 

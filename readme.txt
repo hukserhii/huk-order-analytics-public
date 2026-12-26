@@ -5,7 +5,7 @@ Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.3
 Requires Plugins: woocommerce
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -30,7 +30,7 @@ The plugin reads WooCommerce data through its order APIs. It does not collect at
 * All six native UTM fields: source, medium, campaign, content, term and ID. IDs remain strings, preserving long values and leading zeros.
 * Order trends by day, week or month using the store timezone and WordPress week start, with exact values and separate currencies.
 * Four CSV exports: Sources, Campaigns, UTM Content and Orders.
-* English interface and Ukrainian localization, including interface-language CSV headings and system labels. Original UTM values are not translated.
+* The interface, CSV headings and system labels are available in English, Ukrainian, German, Spanish, French, Italian, Polish and Brazilian Portuguese. Original UTM values are not translated.
 * Responsive administration interface, accessible controls and report loading feedback.
 * Bounded request-time reporting and one active report per store. Failures do not return partial financial reports.
 
@@ -101,6 +101,10 @@ Store operators remain responsible for access permissions, lawful processing, up
 7. Mobile order cards with expandable UTM details.
 
 == Changelog ==
+
+= 1.0.3 =
+* Add German, Spanish, French, Italian, Polish and Brazilian Portuguese translations for the dashboard and CSV exports.
+* Keep installed WordPress language packs ahead of bundled translations.
 
 = 1.0.2 =
 * Lower the WordPress minimum to 6.8 for activation and reporting.
