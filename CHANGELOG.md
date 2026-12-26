@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 — WordPress compatibility and localization
+
+- Lower the minimum WordPress version to 6.8 for activation and reporting. Keep the WooCommerce 9.0 and 64-bit PHP 8.3 minimums.
+- Refresh the translation template and Ukrainian catalogs. Align pagination labels across PHP and JavaScript while preserving WordPress language pack priority.
+- Add links to the developer website and public source repository in the plugin description.
+- Preserve financial calculations, attribution rules and the four CSV export formats.
+
 ## 1.0.1 — Compliance and maintenance update, 2026-12-17
 
 - Sanitize report nonces before verification while retaining capability and input-type checks.

@@ -2,12 +2,12 @@
 /**
  * Plugin Name: HUK Order Analytics for WooCommerce
  * Description: Order analytics and marketing attribution for WooCommerce.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: HUK
  * Author URI: https://www.huk.com.ua/
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Requires at least: 7.0
+ * Requires at least: 6.8
  * Requires PHP: 8.3
  * Requires Plugins: woocommerce
  * WC requires at least: 9.0
@@ -17,9 +17,9 @@
 if (!defined('ABSPATH')) {
     exit;
 }
-define('HUK_ORDER_ANALYTICS_VERSION', '1.0.1');
+define('HUK_ORDER_ANALYTICS_VERSION', '1.0.2');
 $huk_order_analytics_compatibility_issue = static function (): ?string {
-    if (PHP_VERSION_ID < 80300 || PHP_INT_SIZE < 8 || version_compare((string) ($GLOBALS['wp_version'] ?? '0'), '7.0', '<')) {
+    if (PHP_VERSION_ID < 80300 || PHP_INT_SIZE < 8 || version_compare((string) ($GLOBALS['wp_version'] ?? '0'), '6.8', '<')) {
         return 'environment';
     }
     if (!class_exists('WooCommerce') || !function_exists('wc_get_orders') || !defined('WC_VERSION') || version_compare((string) WC_VERSION, '9.0', '<')) {
@@ -29,7 +29,7 @@ $huk_order_analytics_compatibility_issue = static function (): ?string {
 };
 $huk_order_analytics_compatibility_message = static function (string $issue): string {
     return $issue === 'environment'
-        ? __('HUK Order Analytics requires 64-bit PHP 8.3 or later and WordPress 7.0 or later.', 'huk-order-analytics')
+        ? __('HUK Order Analytics requires 64-bit PHP 8.3 or later and WordPress 6.8 or later.', 'huk-order-analytics')
         : __('HUK Order Analytics requires WooCommerce 9.0 or later.', 'huk-order-analytics');
 };
 register_activation_hook(__FILE__, static function () use ($huk_order_analytics_compatibility_issue, $huk_order_analytics_compatibility_message): void {

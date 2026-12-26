@@ -1,11 +1,11 @@
 === HUK Order Analytics for WooCommerce ===
 Contributors: hukserhii
 Tags: woocommerce, analytics, order attribution, utm, reports
-Requires at least: 7.0
+Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.3
 Requires Plugins: woocommerce
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,10 @@ Read-only WooCommerce order analytics with native attribution, currency-separate
 HUK Order Analytics helps store administrators understand existing WooCommerce orders and their recorded marketing attribution. Reports are generated on request inside WooCommerce > Order Analytics.
 
 The plugin reads WooCommerce data through its order APIs. It does not collect attribution, add tracking scripts or change orders. Reports depend on the data WooCommerce has already saved; missing attribution cannot be recovered retrospectively.
+
+**Developed by:** [HUK — WordPress & WooCommerce Development](https://www.huk.com.ua/en/)
+
+**Source code:** [GitHub](https://github.com/hukserhii/huk-order-analytics-public)
 
 == Features ==
 
@@ -34,7 +38,7 @@ There is no advertising-cost import, multi-touch collector, external analytics a
 
 == Installation ==
 
-1. Use a 64-bit PHP 8.3 or later environment with WordPress 7.0 or later and WooCommerce 9.0 or later installed and active.
+1. Use a 64-bit PHP 8.3 or later environment with WordPress 6.8 or later and WooCommerce 9.0 or later installed and active.
 2. Download the installation ZIP and install it through Plugins > Add New > Upload Plugin, or place its huk-order-analytics directory inside wp-content/plugins.
 3. Activate HUK Order Analytics for WooCommerce through the WordPress Plugins screen.
 4. Open WooCommerce > Order Analytics using an account with the manage_woocommerce capability.
@@ -56,7 +60,7 @@ It uses WooCommerce CRUD and declares HPOS compatibility. HPOS and legacy CPT re
 
 = What versions have been tested? =
 
-Representative local testing includes WordPress 7.0, 7.1.5 and 7.2, WooCommerce 9.0.0, 10.8.1, 11.0 and 11.3.1, and PHP 8.3, 8.4 and 8.5 in the recorded test lanes. WordPress 7.2 was checked with PHP 8.5 and MySQL 8.4. The Beta 2 compatibility checks covered WooCommerce 9.0.0 and 10.8.1 on WordPress 7.0/PHP 8.3 with HPOS/CPT and EN/UK; a short reference check used WooCommerce 11.3.1 on WordPress 7.2/PHP 8.5. This is not an exhaustive cross-product of versions. PHP 8.6, Multisite, real shared hosting and multi-node deployments are not qualified. MySQL 8.4 and MariaDB 11.4 have local test evidence; no database-version activation gate is imposed.
+The compatibility audit also covered WordPress 6.8 with WooCommerce 10.4.3 and WordPress 6.8.13 and 6.9.12 with WooCommerce 9.0.0. Representative local testing includes WordPress 7.0, 7.1.5 and 7.2, WooCommerce 9.0.0, 10.8.1, 11.0 and 11.3.1, and PHP 8.3, 8.4 and 8.5 in the recorded test lanes. WordPress 7.2 was checked with PHP 8.5 and MySQL 8.4. The Beta 2 compatibility checks covered WooCommerce 9.0.0 and 10.8.1 on WordPress 7.0/PHP 8.3 with HPOS/CPT and EN/UK; a short reference check used WooCommerce 11.3.1 on WordPress 7.2/PHP 8.5. This is not an exhaustive cross-product of versions. PHP 8.6, Multisite, real shared hosting and multi-node deployments are not qualified. MySQL 8.4 and MariaDB 11.4 have local test evidence; no database-version activation gate is imposed.
 
 = What do financial totals represent? =
 
@@ -97,6 +101,10 @@ Store operators remain responsible for access permissions, lawful processing, up
 7. Mobile order cards with expandable UTM details.
 
 == Changelog ==
+
+= 1.0.2 =
+* Lower the WordPress minimum to 6.8 for activation and reporting.
+* Refresh Ukrainian translations and add developer and source code links.
 
 = 1.0.1 =
 * Sanitize report nonces before verification.
